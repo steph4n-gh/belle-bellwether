@@ -1,0 +1,19 @@
+# The separate 3D game and the trailer production project
+/3d/
+/trailer/
+/masters/
+
+# Generated editions
+/Belle-Bellwether.html
+/extras/*.zip
+/output/
+/dist/
+
+# Local files
+.DS_Store
+._*
+__pycache__/
+.venv/
+.env
+.env.*
+node_modules/

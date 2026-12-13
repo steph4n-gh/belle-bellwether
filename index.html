@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Belle Bellwether | Play the arcade adventure</title>
+    <meta
+      name="description"
+      content="A bell with a blaster and a kingdom gone quiet. Play Belle Bellwether in your browser, ring 56 instruments, meet all 30 Belles and download the game, manual and music."
+    />
+    <meta name="theme-color" content="#101039" />
+    <meta property="og:title" content="Belle Bellwether" />
+    <meta
+      property="og:description"
+      content="Run, jump and blast your way through four musical worlds. Play in your browser or take the game offline."
+    />
+    <meta name="author" content="steph4n" />
+    <meta property="og:url" content="https://steph4n-gh.github.io/belle-bellwether/" />
+    <meta property="og:image" content="https://steph4n-gh.github.io/belle-bellwether/site/trailer.webp" />
+    <meta property="og:image:alt" content="Belle Bellwether flying above Chime Valley" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@steph4n" />
+    <link rel="icon" type="image/svg+xml" href="assets/bell.svg" />
+    <link rel="stylesheet" href="site/style.css" id="site-theme" />
+    <link rel="preload" as="image" href="site/valley.webp" media="(min-width: 681px)" />
+    <link rel="preload" as="image" href="site/pocket.webp" media="(max-width: 680px)" />
+    <script defer src="bells.js"></script>
+    <script defer src="assets/rivals.js"></script>
+    <script defer src="site/site.js"></script>
+  </head>
+  <body class="home" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M10 1h4v11h3V9h3v4h-3v3h-3v3h-4v-3H7v-3H4V9h3v3h3zM2 17h3v3h14v-3h3v6H2z" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M4 2h4v2h4v2h3v2h3v2h3v4h-3v2h-3v2h-3v2H8v2H4z" />
+      </symbol>
+      <symbol id="i-video" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M1 3h22v18H1zM4 5v2h3V5zm6 0v2h4V5zm7 0v2h3V5zM4 9v6h16V9zm0 8v2h3v-2zm6 0v2h4v-2zm7 0v2h3v-2z"
+        />
+      </symbol>
+      <symbol id="i-game" viewBox="0 0 30 22">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M4 1h22v2h2v4h2v13h-2v2h-5v-2h-2v-3H9v3H7v2H2v-2H0V7h2V3h2zm2 4v3H3v3h3v3h3v-3h3V8H9V5zm13 5h-3v3h3zm5-4h-3v3h3z"
+        />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M2 3h8v1h4V3h8v17h-8v2h-4v-2H1V3zM4 6v11h6V6zm10 0v11h6V6z"
+        />
+      </symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M10 1h4v3h3v2h2v8h2v2h1v3H2v-3h1v-2h2V6h2V4h3zm-1 19h6v2h-2v1h-2v-1H9z" />
+      </symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M3 2h3v6H3zm5 3h3v14H8zm5-4h3v22h-3zm5 7h3v8h-3zM3 9h3v7H3z"
+        />
+      </symbol>
+      <symbol id="i-note" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20 1h2v16h-1v2h-2v1h-4v-1h-1v-4h2v-1h3V7L8 9v10H7v2H5v1H1v-1H0v-4h2v-1h3V4h5V3h5V2h5z"
+        />
+      </symbol>
+      <symbol id="i-back" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M13 2h5v4h-4v4h-4v4h4v4h4v4h-5v-3H9v-4H5V9h4V5h4z" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2h4v4h4v4h4v4h-4v4h-4v4h-4v-5h4v-3H0v-4h16V7h-4z" />
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M4 2h6v20H4zm10 0h6v20h-6z" /></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M2 3h4v18H2zm16 0h4v18h-4v-3h-4v-3h-4V9h4V6h4z" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M2 2h5v4h3v3h4V6h3V2h5v5h-4v3h-3v4h3v3h4v5h-5v-4h-3v-3h-4v3H7v4H2v-5h4v-3h3v-4H6V7H2z"
+        />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M1 3h22v4H1zm0 7h22v4H1zm0 7h22v4H1z" />
+      </symbol>
+      <symbol id="i-flip" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M7 1h3v3h8v2h3v3h2v6h-3V9h-3V7h-7v3H7V8H4V6H2V5h2V3h3zm10 22h-3v-3H6v-2H3v-3H1V9h3v6h3v2h7v-3h3v2h3v2h2v1h-2v2h-3z"
+        />
+      </symbol>
+      <symbol id="i-zoom" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M2 2h8v3H5v5H2zm12 0h8v8h-3V5h-5zM2 14h3v5h5v3H2zm17 0h3v8h-8v-3h5z" />
+      </symbol>
+      <symbol id="i-zip" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M3 1h18v22H3zm7 1v3h3V2zm3 3v3h3V5zm-3 3v3h3V8zm3 3v3h3v-3zm-4 4v5h7v-5z"
+        />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <path fill="currentColor" fill-rule="evenodd" d="M8 1h8v2h3v7h3v12H2V10h3V3h3zm0 4v5h8V5zm3 9v5h2v-5z" />
+      </symbol>
+    </svg>
+    <header class="site-nav">
+      <div class="nav-in">
+        <a href="#top" class="brand" aria-label="Belle Bellwether home"
+          ><img src="assets/belle.webp" width="48" height="48" alt="" /><span><b>Belle</b> Bellwether</span></a
+        >
+        <nav aria-label="Main" id="links">
+          <a href="#top" aria-current="page">Home</a>
+          <a href="#bells">Bells</a>
+          <a href="#belles">30 Belles</a>
+          <a href="#worlds">Worlds</a>
+          <a href="#soundtrack">Soundtrack</a>
+          <a href="manual.html">Manual</a>
+        </nav>
+        <a class="download-nav" href="#downloads"
+          ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>Downloads</a
+        >
+        <button
+          type="button"
+          class="mobile-toggle"
+          aria-label="Open menu"
+          aria-controls="links"
+          aria-expanded="false"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg
+          ><svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Belle Bellwether">
+        <canvas class="valley" width="1280" height="544" aria-hidden="true"></canvas>
+        <div class="glints" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="billboard">
+          <h1>
+            <img src="assets/logo.webp" width="1774" height="887" alt="Belle Bellwether" fetchpriority="high" />
+          </h1>
+          <div class="hero-actions">
+            <a class="arc-btn" href="#play"
+              ><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg>Play now</a
+            >
+            <button type="button" class="arc-btn dark" data-video="trailer" title="One Little Bell · 1:20 · English captions">
+              <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg>Watch trailer <span class="runtime">1:20</span>
+            </button>
+          </div>
+        </div>
+        <button class="daybreak" type="button" aria-label="Ring Daybreak in the tower" title="Ring Daybreak">
+          <span aria-hidden="true"></span>
+        </button>
+        <a class="go-down" href="#bells" aria-label="Ring the bells"
+          ><svg class="icon down" aria-hidden="true"><use href="#i-back" /></svg
+          ><svg class="icon down" aria-hidden="true"><use href="#i-back" /></svg
+        ></a>
+      </section>
+      <section class="belfry" id="bells" aria-labelledby="bell-title">
+        <iframe
+          class="sky"
+          src="site/sky.html"
+          loading="lazy"
+          aria-hidden="true"
+          tabindex="-1"
+          title="Animated view from the Bell Tower"
+        ></iframe>
+        <div class="wrap">
+          <h2 id="bell-title" class="display"><i aria-hidden="true"></i>Ring the bells<i aria-hidden="true"></i></h2>
+          <p class="lead">Play 56 instruments. Four move the world. Twelve open secret rooms.</p>
+          <div class="shelf-title">
+            <button type="button" id="prev-bells" aria-label="Previous set of bells">
+              <svg class="icon" aria-hidden="true"><use href="#i-back" /></svg>
+            </button>
+            <h3 id="bell-world" aria-live="polite">Switch Bells</h3>
+            <button type="button" id="next-bells" aria-label="Next set of bells">
+              <svg class="icon flip" aria-hidden="true"><use href="#i-back" /></svg>
+            </button>
+          </div>
+          <div class="bell-shelf" role="group" aria-labelledby="bell-world"></div>
+          <p class="bell-tip" aria-live="polite"></p>
+          <div class="festival-actions">
+            <a class="arc-btn" id="bell-play" href="#stage-1"
+              ><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg><span>Play stage 1-1</span></a
+            >
+            <a class="arc-btn dark" id="to-tower" href="#tower"
+              ><svg class="icon" aria-hidden="true"><use href="#i-bell" /></svg>Bell Tower</a
+            >
+          </div>
+          <div class="festival-more">
+            <a class="text-link" href="#lookout-1" id="bell-view"
+              ><svg class="icon" aria-hidden="true"><use href="#i-play" /></svg><span>Open Lookout</span></a
+            >
+            <button class="text-link" type="button" data-video="vaults">
+              <svg class="icon" aria-hidden="true"><use href="#i-video" /></svg>Inside Cider Cellar
+            </button>
+            <a href="#run" class="text-link"
+              ><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg>Bell Run</a
+            >
+            <button class="text-link" type="button" data-video="bell-run">
+              <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg>29.37s replay
+            </button>
+            <button class="text-link" type="button" data-video="grand-tour">
+              <svg class="icon" aria-hidden="true"><use href="#i-video" /></svg>Grand Tour
+            </button>
+            <a class="text-link" href="manual.html#instruments"
+              ><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg>Bell guide</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="cast star-field" id="belles" aria-labelledby="cast-title">
+        <div class="wrap">
+          <h2 id="cast-title" class="display"><i aria-hidden="true"></i>Meet the Belles<i aria-hidden="true"></i></h2>
+          <p class="duet-intro">
+            Pick one Belle from each set of ten. Your last pick leads.
+            <span>Press <kbd>R</kbd> to swap or <kbd>T</kbd> to rotate the trio.</span>
+          </p>
+          <div
+            class="portraits"
+            role="group"
+            aria-label="Select a Belle. Use arrows to browse, 1 through 0 to pick within a row, R to swap and T to rotate."
+          ></div>
+          <div class="profile">
+            <div class="profile-art">
+              <span class="rays" aria-hidden="true"></span>
+              <div class="figure" aria-hidden="true"><img alt="" src="site/cast-a.webp" /></div>
+              <div class="partners">
+                <button class="text-link" id="duet" type="button"></button
+                ><button class="text-link" id="third" type="button"></button>
+              </div>
+            </div>
+            <div class="profile-bio" aria-live="polite" aria-atomic="true">
+              <div class="micro"><span id="slot"></span><span id="skill"></span></div>
+              <h3 id="bell-name"></h3>
+              <p><span id="bell-copy"></span> <a id="tech" href="manual.html#cast">Moves &amp; tips</a></p>
+              <div class="profile-action">
+                <a class="arc-btn small" id="play-as" href="#play"></a
+                ><a class="text-link" id="try-duet" href="#soundcheck"
+                  >Try trio <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="tour" id="worlds" aria-labelledby="tour-title">
+        <div class="wrap">
+          <h2 id="tour-title" class="display">
+            <i aria-hidden="true"></i>Explore the worlds<i aria-hidden="true"></i>
+          </h2>
+          <p class="lead">
+            Pick a stage or race. Visit Lookout to ring its Wild Bell or take the Grand Tour through all 16 scenes.
+          </p>
+          <div class="map-tabs" role="group" aria-label="Select a world">
+            <button type="button" aria-pressed="true"><span>01</span>Chime Valley</button
+            ><button type="button" aria-pressed="false"><span>02</span>Moonlit Grove</button
+            ><button type="button" aria-pressed="false"><span>03</span>Brassworks</button
+            ><button type="button" aria-pressed="false"><span>04</span>Starfall Spire</button>
+          </div>
+          <div class="map-grid">
+            <div class="stage-preview">
+              <button type="button" class="monitor" aria-label="Enlarge gameplay screenshot">
+                <img
+                  src="site/stills/stage-1.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="Morning Glory"
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <p id="stats" aria-live="polite"></p>
+              <a class="arc-btn" href="#lookout-1" id="scene-link"
+                ><svg class="icon" aria-hidden="true"><use href="#i-bell" /></svg><span>Ring the Bee bell</span></a
+              >
+            </div>
+            <div class="map-list">
+              <h3 id="where"></h3>
+              <div id="stages" role="group" aria-label="View a stage, boss or race"></div>
+              <a id="door-link" class="text-link" href="manual.html#vaults">Key bells</a>
+              <a class="text-link" id="hint" href="manual.html#stage-1"
+                ><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg> <span>Find the gold bells</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="soundtrack" class="sound star-field" aria-labelledby="sound-title">
+        <div class="wrap">
+          <h2 id="sound-title" class="display"><i aria-hidden="true"></i>The soundtrack<i aria-hidden="true"></i></h2>
+          <div class="deck">
+            <div class="left-deck">
+              <div class="cover">
+                <span class="record" aria-hidden="true"></span
+                ><img
+                  src="assets/cover.webp"
+                  alt="Belle Bellwether Original Soundtrack"
+                  width="1254"
+                  height="1254"
+                  loading="lazy"
+                />
+              </div>
+              <div class="media-bar">
+                <button id="prev" aria-label="Previous track">
+                  <svg class="icon" aria-hidden="true"><use href="#i-prev" /></svg>
+                </button>
+                <button id="listen" class="play-pause" aria-label="Play">
+                  <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg
+                  ><svg class="icon" aria-hidden="true"><use href="#i-pause" /></svg>
+                </button>
+                <button id="next" aria-label="Next track">
+                  <svg class="icon flip" aria-hidden="true"><use href="#i-prev" /></svg>
+                </button>
+              </div>
+            </div>
+            <div class="music-ui">
+              <div class="music-top">
+                <span id="track-count" class="micro"></span
+                ><a class="text-link" href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Soundtrack.zip" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg> Get album &amp; Bell Kit</a
+                >
+              </div>
+              <h3 id="track" aria-live="polite">Sunbeam Strut</h3>
+              <div class="track-time">
+                <span id="pos">0:00</span
+                ><input
+                  type="range"
+                  min="0"
+                  max="53"
+                  step="0.1"
+                  value="0"
+                  aria-label="Song position"
+                  id="progress"
+                /><span id="duration">0:53</span>
+              </div>
+              <div class="album-controls">
+                <button
+                  id="repeat"
+                  type="button"
+                  aria-label="Repeat current track"
+                  aria-pressed="false"
+                  title="Repeat current track"
+                >
+                  <svg class="icon" aria-hidden="true"><use href="#i-flip" /></svg>
+                  <span>Loop all</span>
+                </button>
+                <button id="silence" type="button" aria-label="Mute album">
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                    <path fill="currentColor" d="M1 8h5V6h3V4h3v16H9v-2H6v-2H1z" />
+                    <path
+                      class="audible"
+                      fill="currentColor"
+                      d="M14 8h2v2h2v4h-2v2h-2v-3h1v-2h-1zm4-4h2v2h2v3h1v6h-1v3h-2v2h-2v-3h2V7h-2z"
+                    />
+                    <path class="silent" stroke="currentColor" stroke-width="2.6" d="m15 8 7 8m-7 0 7-8" />
+                  </svg>
+                </button>
+                <input id="volume" type="range" min="0" max="100" value="75" aria-label="Album volume" />
+              </div>
+              <audio id="player" preload="none"></audio>
+              <ol class="playlist" aria-label="Soundtrack"></ol>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="downloads" id="downloads" aria-labelledby="downloads-title">
+        <div class="wrap">
+          <h2 id="downloads-title" class="display"><i aria-hidden="true"></i>Downloads<i aria-hidden="true"></i></h2>
+          <div class="box-shelf">
+            <div class="collectible">
+              <button class="case" type="button" aria-label="Turn the game case over" aria-pressed="false">
+                <span class="package"
+                  ><img
+                    class="front"
+                    src="site/front.webp"
+                    loading="lazy"
+                    alt="Box cover with Belle racing through Chime Valley"
+                    width="1049"
+                    height="1499" /><span class="spine">Belle Bellwether</span
+                  ><img
+                    class="reverse"
+                    src="site/back.webp"
+                    loading="lazy"
+                    width="867"
+                    height="1225"
+                    alt="Back of the game case"
+                /></span>
+              </button>
+              <div class="case-controls">
+                <button class="text-link turn">
+                  <svg class="icon" aria-hidden="true"><use href="#i-flip" /></svg> <span>See the back</span>
+                </button>
+                <button class="text-link" id="inspect">
+                  <svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg> Enlarge
+                </button>
+              </div>
+            </div>
+            <div class="downloads-copy">
+              <h3>The complete edition</h3>
+              <p>
+                Get the offline game, 56-page manual, cast and bell chart, printable box, 92 stickers, 19 songs, 56
+                bell samples, six videos and original art.
+              </p>
+              <div class="pack-cta">
+                <a class="arc-btn" href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Complete.zip" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg> Download all</a
+                ><small>ZIP · 784 MB</small>
+              </div>
+              <div class="drop-list">
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether.html" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg>Offline game<small
+                    >HTML · 62 MB</small
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg
+                ></a>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Manual.pdf" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg>Illustrated manual<small
+                    >PDF · 57 MB</small
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg
+                ></a>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Duets.pdf" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-bell" /></svg>Cast &amp; bell chart<small
+                    >PDF · 22 MB</small
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg
+                ></a>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Case.pdf" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-flip" /></svg>Case insert<small
+                    >PDF · 5 MB</small
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg
+                ></a>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Mini-Box.pdf" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zip" /></svg>Mini game box<small
+                    >PDF · 5 MB</small
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg
+                ></a>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Art.zip" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zip" /></svg>Stickers &amp; art<small
+                    >ZIP · 121 MB</small
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg
+                ></a>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Soundtrack.zip" download
+                  ><svg class="icon" aria-hidden="true"><use href="#i-note" /></svg>Album &amp; Bell Kit<small
+                    >ZIP · 27 MB</small
+                  ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg
+                ></a>
+              </div>
+              <a class="text-link print-link" href="manual.html#print"
+                ><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg> Print &amp; fold guide
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="finale">
+        <div>
+          <h2>Ready to ring?</h2>
+          <div class="end-actions">
+            <a class="arc-btn" href="#play"
+              ><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg>Play now</a
+            ><a class="arc-btn dark" href="manual.html"
+              ><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg>Manual</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="foot-content wrap">
+        <a class="brand" href="#top"
+          ><img src="assets/belle.webp" width="44" height="44" alt="" /><span><b>Belle</b> Bellwether</span></a
+        >
+        <div class="foot-links">
+          <a href="#play">Play now</a><a href="manual.html">Manual</a><a href="manual.html#help">Help</a
+          ><a href="#downloads">Downloads</a>
+        </div>
+        <a class="go-up" href="#top"
+          ><svg class="icon up" aria-hidden="true"><use href="#i-back" /></svg> Back to top</a
+        >
+      </div>
+      <div class="byline wrap">
+        <span>Created by <a href="https://x.com/steph4n">@steph4n</a> · <a href="https://github.com/steph4n-gh">steph4n-gh</a> on GitHub</span>
+        <span><a href="https://github.com/steph4n-gh/belle-bellwether">Get the source</a> · <a href="https://github.com/steph4n-gh/belle-bellwether/blob/main/CREDITS.md">Credits &amp; licenses</a></span>
+      </div>
+    </footer>
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <div class="dialog-bar">
+        <h2 id="viewer-title"></h2>
+        <div class="trailer-tools">
+          <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Trailer.mp4" download="Belle-Bellwether-Trailer.mp4" aria-label="Get the trailer in MP4 format">
+            <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>MP4
+          </a>
+          <a href="#play"><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg>Play now</a>
+        </div>
+        <button type="button" class="close" aria-label="Close">
+          <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <div class="screen"></div>
+    </dialog>
+    <script id="trailer-captions" type="text/vtt">WEBVTT
+
+00:00:00.420 --> 00:00:03.750
+[Birdsong and a music-box melody]
+
+00:00:04.450 --> 00:00:05.950
+[A tower bell tolls]
+
+00:00:05.990 --> 00:00:07.990
+[Hush King laughs] At last!
+
+00:00:08.030 --> 00:00:10.300
+Absolute silence.
+
+00:00:10.440 --> 00:00:12.050
+[Belle] Yoo-hoo, Your Highness!
+
+00:00:12.220 --> 00:00:13.500
+You missed one!
+
+00:00:13.620 --> 00:00:14.660
+Woo-hoo!
+
+00:00:14.720 --> 00:00:16.620
+[Drums roll into a brass fanfare]
+
+00:00:20.210 --> 00:00:22.180
+[Flute and chiming bells]
+
+00:00:26.020 --> 00:00:28.090
+[A train whistles over electric guitar]
+
+00:00:31.790 --> 00:00:33.980
+[Strings and brass soar]
+
+00:00:39.390 --> 00:00:41.700
+[Bells echo inside the cellar]
+
+00:00:45.250 --> 00:00:46.520
+[Eight notes race up the scale]
+
+00:00:46.810 --> 00:00:47.930
+[Hush King] Wha… You?!
+
+00:00:47.970 --> 00:00:49.950
+You’re just one little bell!
+
+00:00:50.000 --> 00:00:52.390
+[Belle giggles] Make that thirty!
+
+00:00:52.430 --> 00:00:54.500
+[The whole band bursts in]
+
+00:00:59.240 --> 00:01:01.910
+[Drums pound under a flurry of chimes]
+
+00:01:06.120 --> 00:01:07.180
+[Hush King] No, no, no!
+
+00:01:07.210 --> 00:01:09.440
+I said SILENCE!
+
+00:01:09.480 --> 00:01:11.360
+[Drumroll and a trumpet blast]
+
+00:01:11.800 --> 00:01:14.630
+[Triumphant fanfare]
+
+00:01:16.860 --> 00:01:18.860
+[Hush King, softly] Quiet, please?
+
+00:01:19.060 --> 00:01:19.970
+[Ding!]
+</script>
+    <template id="arcade"
+      ><style>
+        * {
+          box-sizing: border-box;
+        }
+        html,
+        body {
+          margin: 0;
+          width: 100%;
+          height: 100%;
+          overflow: hidden;
+          background: #080825;
+          overscroll-behavior: none;
+        }
+        body {
+          display: grid;
+          place-items: center;
+          user-select: none;
+          -webkit-user-select: none;
+          -webkit-touch-callout: none;
+          touch-action: none;
+        }
+        canvas {
+          display: block;
+          width: min(100vw, 177.778vh);
+          height: min(100vh, 56.25vw);
+          width: min(100vw, 177.778dvh);
+          height: min(100dvh, 56.25vw);
+          outline: 0;
+          touch-action: none;
+        }
+        #announce {
+          position: absolute;
+          width: 1px;
+          height: 1px;
+          overflow: hidden;
+          clip-path: inset(100%);
+        }
+        @media (orientation: portrait) {
+          body {
+            background: radial-gradient(ellipse at center, #302372, #090b2f);
+          }
+          body::after {
+            content: "Turn sideways for a larger view";
+            position: absolute;
+            bottom: 9%;
+            color: #c0c7ff;
+            font: bold 14px system-ui;
+            letter-spacing: 0.5px;
+          }
+        }</style
+      ><canvas
+        width="1280"
+        height="720"
+        tabindex="0"
+        aria-label="Belle Bellwether. Use arrows and Enter to select. Move with A and D. Jump twice with Space or W. Hold J to track and fire. Press S or Down in a checkpoint arch to enter a secret room. Q toggles auto fire, K to dash, L to ring. Choose a Belle in your row with keys 1 through 0. Press R to swap with your partner, or T to rotate the trio. In the Bell Tower use A S D F to play, Q and E for worlds, Space to loop, C for checkpoint chimes and R for Echo. Row one includes Stella on 9 for collecting all 36 gold bells and Tempo on 0 for beating all four rivals. Escape pauses."
+      ></canvas>
+      <div id="announce" role="status"></div>
+      <script src="bells.js"></script>
+      <script src="art.js"></script>
+      <script src="levels.js"></script>
+      <script src="assets/rivals.js"></script>
+      <script src="assets/sounds.js"></script>
+      <script src="assets/soundtrack.js"></script>
+      <script src="audio.js"></script>
+      <script src="game.js"></script>
+      <script src="living.js"></script>
+      <script src="vaults.js"></script>
+      <script src="world.js"></script>
+      <script src="tower.js"></script>
+      <script src="ui.js"></script
+    ></template>
+  </body>
+</html>

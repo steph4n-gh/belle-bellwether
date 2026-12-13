@@ -1,0 +1,113 @@
+BELLE BELLWETHER
+Complete Edition
+A game by steph4n · https://x.com/steph4n
+https://github.com/steph4n-gh/belle-bellwether
+
+The code uses the MIT License. The original art, music and game
+content use CC BY 4.0. See CREDITS.md for reuse and brand guidelines.
+
+PLAY
+Open Belle-Bellwether.html in a web browser. The game includes every
+level, song and effect. You can play offline without installing anything.
+
+Pick a Belle from each row and press Enter. Your last pick leads.
+Press R to swap with your first partner or T to bring the third Belle
+to the front. Keys 1 through 0 pick a new leader in the current row.
+The first two gold bells bring in your partners. The third adds a shield.
+
+Hold D and J to run and fire. Use Space to jump twice, K to dash and
+L to ring. Tap Q for automatic fire. Press Esc to pause. In Settings
+you can change the controls and adjust music and effects.
+
+RING THE BELLS
+Find the four instruments in each stage. Touch one, shoot it or use a
+charged Ring nearby. Ring all four in one visit to start a Bell Parade.
+Finish to keep your finds. Find all 12 in a world to play its Great Bell
+in the Bell Tower. The maps on pages 10–13 show you where to look.
+
+In Bell Run, sprint through all four worlds. Try to ring 16 instruments.
+The clock waits for you to move or fire.
+Check the Videos folder for a route that gets them all in 29.37 seconds.
+
+SECRET ROOMS
+Look for a key bell at the first checkpoint of each campaign stage.
+Ring the Apple bell in Morning Glory at 29%. Press S or Down under the
+arch. The outside clock pauses while you explore. Shoot each switch
+and land on its platform. Any flower counts for the Bloom switch.
+Hold right to ride the lifts and ferries. Jump at the flowers.
+Frost stops traps.
+
+Light all the stars and take the crown. You return with a shield,
+full health and full charge. Hold right and jump to ride the gold
+rail. The rail stays in that stage. Each crown is worth 2,500 points
+once per stage attempt. To leave early, use Down at the left arch
+or choose Return to stage on pause. See pages 52–55 for every door.
+Ride through all eight bells on the rail to play the stage tune.
+The last bell sets off a free Ring and wakes the local wildlife.
+Watch the airship overhead. It carries each key you’ve found in this
+world. Find all three to put a crown on the sail.
+
+WILD BELLS
+Shoot or touch a winged bell and keep running right. Catch all eight
+little bells in seven seconds for a Wild Star and 2,500 points. Pause
+to see where the bell is. Find one in each stage and race. Pages 48–51
+show the locations. Play all 16 on sets 7–10 in the Bell Tower.
+
+On the title screen, press O or choose Lookout. Left and right change
+the view. Space rings the bell. T starts and stops the Grand Tour.
+After a successful chase, watch the skies on your next run. Ring
+a bell at the Lookout to hear the rescued bells answer. Each world
+has three stage bells and one race bell in its flying quartet.
+
+MAKE MUSIC
+In Bell Tower, play A S D F. Use Q and E to change sets. Press Space to
+loop the last eight strikes and play along. Press C to save your tune
+as your checkpoint chime. To go back to the alarm clock, doorbell,
+ship’s bell and Liberty Bell, choose Use Default. Press R for Echo.
+Copy the flashing bells in order. There are twelve stars to earn.
+
+In Soundcheck, both partners join right away. Pick a portrait below to
+change the leader. Try R and T while holding fire. Hit a target to see
+your damage. Your hearts are safe here. Press L to see the full choir.
+
+SAVES
+Progress lives in this browser profile. Reopen the same file in the same
+location. Private tabs, clearing site data or moving the file may leave
+you with a separate save. A website save can be separate too.
+
+EXPLORE
+Open Player Manual.pdf for the full guide. The contents page is clickable.
+Gold Bell Guide.html shows all 36 gold bell locations. Open a stage to
+reveal its pictures. Avoid the guide if you want to find them yourself.
+Look in Artwork / Secret Rooms for the doors, platforms, painted
+backgrounds and twelve pictures from inside the rooms.
+
+Start with One Little Bell in Videos. The Hush King wants silence.
+Belle has other plans. For English captions, open the matching VTT
+file in your player’s subtitle menu.
+
+Watch Inside Cider Cellar for the full key and crown route. Videos
+also includes Grand Tour, Bell Run, Homecoming and a keyboard walkthrough
+of Morning Glory. Homecoming shows a chase and all four quartets.
+Soundtrack includes 19 MP3s, a playlist and the Bell Kit
+with 56 individual WAV files. Choose Jukebox to play the score in game.
+
+PRINT
+In Print, choose A4 or US Letter. Use 100% or Actual Size. The A4 case
+insert prints in one piece. The Letter insert has two single-sided sheets
+with a joining strip hidden under the front cover.
+
+For the booklet, use landscape and print double-sided on the short edge.
+Stack the trimmed sheets from 1 through 14 with their outside faces down,
+fold them all down the middle, then staple along the crease.
+
+For Duets.pdf, print double-sided in portrait on the long edge. You get
+the cast on the front and all 56 instruments on the back. Stickers.pdf
+includes nine sheets. Sheets 4–7 have ten instruments per world.
+Sheets 8 and 9 feature the four switches and twelve keys.
+
+The folded manual fits in a DVD case. The mini box is a smaller display
+piece. Its instructions are on the sheet. Wallpapers, the cast, the bells
+and the original cover are in Artwork.
+
+Happy ringing!

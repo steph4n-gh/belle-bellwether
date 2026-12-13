@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>View from the Bell Tower</title>
+    <base href="../" />
+    <style>
+      html,
+      body,
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        margin: 0;
+      }
+      canvas {
+        object-fit: cover;
+        opacity: 0;
+        transition: opacity 0.3s;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        canvas {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas width="1280" height="720" data-scenery="true" aria-hidden="true"></canvas>
+    <script src="bells.js"></script>
+    <script src="art.js"></script>
+    <script src="living.js"></script>
+    <script src="vaults.js"></script>
+    <script>
+      "use strict";
+      const still = matchMedia("(prefers-reduced-motion: reduce)");
+      const save = {
+        get shake() {
+          return !still.matches;
+        },
+      };
+      const sky = { skyTime: 0, wildTime: -10, toll: -10 };
+      let scene = 0,
+        visible = false,
+        ready = false,
+        frame = 0,
+        last = 0;
+      function schedule() {
+        if (ready && visible && !document.hidden && !frame) frame = requestAnimationFrame(draw);
+      }
+      function draw(now) {
+        frame = 0;
+        if (!visible || document.hidden) return;
+        if (!still.matches && now - last < 32) return schedule();
+        if (!still.matches) sky.skyTime += Math.min(0.06, (now - last) / 1000);
+        last = now;
+        if (scene >= 16) vaultSky(scene - 16, sky);
+        else landscape(scene, 0, 0, W, H, sky);
+        image("balcony", 0, 0, W, H);
+        screenCanvas.style.opacity = 1;
+        if (!still.matches) schedule();
+      }
+      addEventListener("message", (e) => {
+        if (e.source !== parent || !Number.isInteger(e.data?.scene) || e.data.scene < 0 || e.data.scene > 27) return;
+        scene = e.data.scene;
+        save.vaults = e.data.vaults & 4095;
+        sky.toll = e.data.ring ? sky.skyTime : -10;
+        sky.wildTime = e.data.wild ? sky.skyTime - (still.matches ? 1.4 : 0) : -10;
+        schedule();
+      });
+      new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        schedule();
+      }).observe(screenCanvas);
+      document.addEventListener("visibilitychange", schedule);
+      still.addEventListener("change", schedule);
+      Promise.all(loading).then(() => {
+        ready = true;
+        schedule();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,3127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Player’s Manual | Belle Bellwether</title>
+    <meta
+      name="description"
+      content="All 56 instruments, the Bell Tower, 30 Belles, twelve stages, controls, boss tips and racing lines."
+    />
+    <meta name="theme-color" content="#101039" />
+    <meta property="og:title" content="Player’s manual | Belle Bellwether" />
+    <meta
+      property="og:description"
+      content="Run, jump and blast your way through four musical worlds. Play in your browser or take the game offline."
+    />
+    <meta name="author" content="steph4n" />
+    <meta property="og:url" content="https://steph4n-gh.github.io/belle-bellwether/manual.html" />
+    <meta property="og:image" content="https://steph4n-gh.github.io/belle-bellwether/site/trailer.webp" />
+    <meta property="og:image:alt" content="Belle Bellwether flying above Chime Valley" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@steph4n" />
+    <link rel="icon" type="image/svg+xml" href="assets/bell.svg" />
+
+    <link rel="stylesheet" href="site/style.css" id="site-theme" />
+  </head>
+  <body class="guide" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M10 1h4v11h3V9h3v4h-3v3h-3v3h-4v-3H7v-3H4V9h3v3h3zM2 17h3v3h14v-3h3v6H2z" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M4 2h4v2h4v2h3v2h3v2h3v4h-3v2h-3v2h-3v2H8v2H4z" />
+      </symbol>
+      <symbol id="i-video" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M1 3h22v18H1zM4 5v2h3V5zm6 0v2h4V5zm7 0v2h3V5zM4 9v6h16V9zm0 8v2h3v-2zm6 0v2h4v-2zm7 0v2h3v-2z"
+        />
+      </symbol>
+      <symbol id="i-game" viewBox="0 0 30 22">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M4 1h22v2h2v4h2v13h-2v2h-5v-2h-2v-3H9v3H7v2H2v-2H0V7h2V3h2zm2 4v3H3v3h3v3h3v-3h3V8H9V5zm13 5h-3v3h3zm5-4h-3v3h3z"
+        />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M2 3h8v1h4V3h8v17h-8v2h-4v-2H1V3zM4 6v11h6V6zm10 0v11h6V6z"
+        />
+      </symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M3 2h3v6H3zm5 3h3v14H8zm5-4h3v22h-3zm5 7h3v8h-3zM3 9h3v7H3z"
+        />
+      </symbol>
+      <symbol id="i-note" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20 1h2v16h-1v2h-2v1h-4v-1h-1v-4h2v-1h3V7L8 9v10H7v2H5v1H1v-1H0v-4h2v-1h3V4h5V3h5V2h5z"
+        />
+      </symbol>
+      <symbol id="i-back" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M13 2h5v4h-4v4h-4v4h4v4h4v4h-5v-3H9v-4H5V9h4V5h4z" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2h4v4h4v4h4v4h-4v4h-4v4h-4v-5h4v-3H0v-4h16V7h-4z" />
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M4 2h6v20H4zm10 0h6v20h-6z" /></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M2 3h4v18H2zm16 0h4v18h-4v-3h-4v-3h-4V9h4V6h4z" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M2 2h5v4h3v3h4V6h3V2h5v5h-4v3h-3v4h3v3h4v5h-5v-4h-3v-3h-4v3H7v4H2v-5h4v-3h3v-4H6V7H2z"
+        />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M1 3h22v4H1zm0 7h22v4H1zm0 7h22v4H1z" />
+      </symbol>
+      <symbol id="i-flip" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M7 1h3v3h8v2h3v3h2v6h-3V9h-3V7h-7v3H7V8H4V6H2V5h2V3h3zm10 22h-3v-3H6v-2H3v-3H1V9h3v6h3v2h7v-3h3v2h3v2h2v1h-2v2h-3z"
+        />
+      </symbol>
+      <symbol id="i-zoom" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M2 2h8v3H5v5H2zm12 0h8v8h-3V5h-5zM2 14h3v5h5v3H2zm17 0h3v8h-8v-3h5z" />
+      </symbol>
+      <symbol id="i-zip" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M3 1h18v22H3zm7 1v3h3V2zm3 3v3h3V5zm-3 3v3h3V8zm3 3v3h3v-3zm-4 4v5h7v-5z"
+        />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <path fill="currentColor" fill-rule="evenodd" d="M8 1h8v2h3v7h3v12H2V10h3V3h3zm0 4v5h8V5zm3 9v5h2v-5z" />
+      </symbol>
+    </svg>
+    <header class="site-nav">
+      <div class="nav-in">
+        <a href="index.html#top" class="brand" aria-label="Belle Bellwether home"
+          ><img src="assets/belle.webp" width="48" height="48" alt="" /><span><b>Belle</b> Bellwether</span></a
+        >
+        <nav aria-label="Main" id="links">
+          <a href="index.html#top">Home</a>
+          <a href="index.html#bells">Bells</a><a href="index.html#belles">30 Belles</a>
+          <a href="index.html#worlds">Worlds</a>
+          <a href="index.html#soundtrack">Soundtrack</a>
+          <a href="manual.html" aria-current="page">Manual</a>
+        </nav>
+        <a class="download-nav" href="index.html#downloads"
+          ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>Downloads</a
+        >
+        <button
+          type="button"
+          class="mobile-toggle"
+          aria-label="Open menu"
+          aria-controls="links"
+          aria-expanded="false"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg
+          ><svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <div class="guide-hero star-field">
+        <div class="wrap">
+          <div class="guide-title">
+            <div class="micro">Belle Bellwether</div>
+            <h1>Player's manual</h1>
+            <p>The Hush King stole the valley’s song. You have a trumpet, two jumps and a whole choir to find.</p>
+            <div class="guide-cta">
+              <a class="arc-btn small" href="index.html#play"
+                ><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg>Play now</a
+              >
+              <a class="text-link" href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Manual.pdf" download
+                ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg> Manual PDF</a
+              >
+            </div>
+          </div>
+          <div class="guide-cover" aria-hidden="true">
+            <div class="rays"></div>
+            <span class="figure f1"><img alt="" src="site/cast-a.webp" /></span
+            ><span class="figure f2"><img alt="" src="site/cast-a.webp" /></span>
+          </div>
+        </div>
+      </div>
+      <div class="guide-paper">
+        <div class="wrap reader">
+          <nav class="contents" aria-labelledby="contents-label">
+            <h2 id="contents-label">
+              <svg class="icon" aria-hidden="true"><use href="#i-book" /></svg> Contents
+            </h2>
+            <a href="#start"><span>01</span>First run</a>
+            <a href="#controls"><span>02</span>Controls</a>
+            <a href="#moves"><span>03</span>Speed tricks</a>
+            <a href="#choir"><span>04</span>Bells &amp; powers</a>
+            <a href="#instruments"><span>05</span>Stage bells</a><a href="#vaults"><span>+</span>Secret rooms</a
+            ><a href="#cast"><span>06</span>The Belles</a>
+            <a href="#atlas"><span>07</span>Gold bell guide</a>
+            <a href="#guardians"><span>08</span>Guardians</a>
+            <a href="#records"><span>09</span>Races &amp; ranks</a>
+            <a href="#help"><span>10</span>Help &amp; downloads</a>
+          </nav>
+          <article>
+            <section class="chapter" id="start">
+              <h2><span>01</span>Your first run</h2>
+
+              <p>
+                Pick a portrait on the title screen, then press <kbd>Enter</kbd> or choose
+                <strong>Start Game</strong>. Run right and ring the great bell at the end of the stage. Every third
+                stage, a guardian stands between you and the finish.
+              </p>
+              <p>
+                Listen for the key at the first checkpoint.
+                <a href="#vaults">Watch Belle open the first secret room</a>.
+              </p>
+              <button class="spread" type="button" data-video="keys" aria-label="Watch the keyboard walkthrough">
+                <img
+                  src="site/stills/rail.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="Belle grinds the music staff above Chime Valley."
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-play" /></svg>Watch keyboard walkthrough</span
+                >
+              </button>
+              <ol class="steps">
+                <li>
+                  <strong>Keep moving while firing.</strong> Hold <kbd>D</kbd> + <kbd>J</kbd>. Switch from D to A
+                  while holding J to back away and keep your target. Tap <kbd>Q</kbd> for automatic fire if you’d like
+                  a free hand.
+                </li>
+                <li>
+                  <strong>Follow the notes.</strong> Near the end of the first short row in Morning Glory, hold
+                  <kbd>Space</kbd> to reach your first gold bell. Save the second jump to correct your landing.
+                </li>
+                <li>
+                  <strong>Catch the rail.</strong> Jump onto the curved music staff and let it launch you. As you
+                  approach the first blue winged bell, press <kbd>K</kbd> to ride the chain.
+                </li>
+              </ol>
+            </section>
+            <section class="chapter" id="controls">
+              <h2><span>02</span>Controls</h2>
+
+              <p>
+                These are the default bindings. In <strong>Settings → Keyboard</strong>, pick any of ten actions and
+                press the key you want. If that key belongs to another action, the two primary keys swap.
+              </p>
+              <table class="keys">
+                <thead>
+                  <tr>
+                    <th scope="col">Action</th>
+                    <th scope="col">Keyboard</th>
+                    <th scope="col">Gamepad</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Move</th>
+                    <td>A / D or Left / Right</td>
+                    <td>Left stick or D-pad</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Jump twice</th>
+                    <td>Space, W, Up or Z</td>
+                    <td>A</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Fall faster</th>
+                    <td>Hold S or Down</td>
+                    <td>Hold down</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Drop through a ledge</th>
+                    <td>Down + jump</td>
+                    <td>Down + A</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Fire</th>
+                    <td>J or X</td>
+                    <td>X, right bumper or right trigger</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Toggle Auto Fire</th>
+                    <td>Q</td>
+                    <td>Select / View</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Dash</th>
+                    <td>K, Shift or C</td>
+                    <td>B, left bumper or left trigger</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Ring</th>
+                    <td>L, E or V</td>
+                    <td>Y</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Swap partners</th>
+                    <td>R</td>
+                    <td>Click the left stick</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Rotate trio</th>
+                    <td>T</td>
+                    <td>D-pad Up</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Change Belle</th>
+                    <td>1 through 0 in the active row</td>
+                    <td>Click the right stick to cycle through the cast</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Pause or resume</th>
+                    <td>Esc or P</td>
+                    <td>Start</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Choose a menu item</th>
+                    <td>Arrows and Enter</td>
+                    <td>D-pad and A</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Mute / fullscreen</th>
+                    <td>M / F (use the fullscreen icon in the Tower)</td>
+                    <td>Title screen buttons</td>
+                  </tr>
+                </tbody>
+              </table>
+              <h3>Mouse and one-handed play</h3>
+              <p>
+                Hold the left mouse button and point to aim. Right-click to dash. Prefer to keep one hand on the keys?
+                Turn on Auto Fire, move with A and D, jump with W, dive with S, dash with Shift and ring with E.
+              </p>
+              <p>
+                In the Keyboard menu, <strong>Space Fires</strong> moves firing to your thumb. W, Up and Z still jump.
+              </p>
+              <h3>Touchscreen</h3>
+              <p>
+                Turn your device sideways. Slide between the arrows to steer. Tap <strong>Auto</strong> or hold
+                <strong>Fire</strong>. The up arrow jumps, the double chevron dashes, down drops and the bell rings.
+                Tap <strong>Swap</strong> by the hearts to trade places with your partner or <strong>Next</strong> to
+                rotate the trio. Pause to choose any of the three.
+              </p>
+              <aside class="callout">
+                <strong>Need a little room to practice?</strong> Settings has <strong>Extra Hearts</strong> for eight
+                hearts and more protection after a hit. You can switch off
+                <strong>Shake + Flash</strong> independently.
+              </aside>
+            </section>
+            <section class="chapter" id="moves">
+              <h2><span>03</span>Speed tricks</h2>
+
+              <p>
+                Keep your direction held as you jump. Belle gives you a moment of leeway on both sides of a landing,
+                so you can press jump just before your feet touch down or just after you leave a ledge.
+              </p>
+              <dl class="moves">
+                <div>
+                  <dt>Short hop</dt>
+                  <dd>
+                    Tap jump to clear a low obstacle. Hold for height. Jump again near the top of the arc to reach the
+                    high route.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Long jump</dt>
+                  <dd>
+                    Run and press jump and dash together. Either can come first. Need a flat dash in the air? Let go
+                    of jump before you dash.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Skip</dt>
+                  <dd>
+                    Jump again just as you land while holding your direction. You’ll carry a burst of speed into the
+                    next gap.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Rail ride</dt>
+                  <dd>
+                    Land on a curved music staff to grind it. Your dash recharges. Jump off early to reach a ledge or
+                    ride to the end for a launch.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Sky ride</dt>
+                  <dd>
+                    Dash toward the first blue winged bell. Keep shooting as you fly through the chain. Jump to leave
+                    early or steer back to cancel.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Bell Drop</dt>
+                  <dd>
+                    In the air, hold down and dash. You’ll land with a blast that clears shots. Hold jump through
+                    impact to rebound with an air jump ready.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Parry</dt>
+                  <dd>
+                    Dash into a flying shot to send it back. Dash through a small enemy to refresh your dash and air
+                    jump. Land on one to bounce.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Rescue</dt>
+                  <dd>
+                    A fall costs a heart. Keep steering to bounce back with a winged Belle. Release the direction to
+                    return to solid ground.
+                  </dd>
+                </div>
+              </dl>
+            </section>
+            <section class="chapter" id="choir">
+              <h2><span>04</span>Bells &amp; powers</h2>
+
+              <p>
+                Gold notes fill the turquoise meter. At full charge, press <kbd>L</kbd> to <strong>Ring</strong>. The
+                shock wave clears incoming shots and damages nearby enemies. Shoot a hanging chime for a smaller
+                blast.
+              </p>
+              <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                <img
+                  src="Preview.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="The unlocked Belles circle their leader during Full Choir."
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <h3>Recruit a choir</h3>
+              <p>
+                There are three gold bells in each campaign stage. Each one adds a winged companion, restores your
+                dash and gives you an air jump. Your two partners join you at the first and second bells and add their
+                own shots. Companions pull in nearby notes. Collect all three to gain a shield against a hit. A fall
+                still costs a heart.
+              </p>
+              <p>
+                Ring at full charge with all three bells to start <strong>Full Choir</strong>. For four seconds, every
+                unlocked Belle joins one of three spinning rings, blocking shots and cutting your dash cooldown in
+                half.
+              </p>
+              <h3>Temporary upgrades</h3>
+              <p>Each power lasts eleven seconds and stays with you when you switch Belles.</p>
+              <ul class="powers">
+                <li><b>Triple Chord</b> adds a pair of side shots.</li>
+                <li><b>Seeking Echo</b> steers shots toward a target.</li>
+                <li><b>Piercing Bolt</b> powers up shots and sends them through enemies.</li>
+              </ul>
+              <p>
+                A soloist will chase you in each world. Outrun the soloist to escape, or win the duel to earn a
+                shield. If you already have a shield, winning restores a heart.
+              </p>
+            </section>
+            <section class="chapter" id="instruments">
+              <h2><span>05</span>Stage bells</h2>
+              <p>
+                Every stage hides four instruments. Run into one, shoot it, or set off a charged Ring nearby. The
+                little pictures beside your gold bells fill in as you play. Each first strike is worth 250 points.
+                Finish the stage to keep the ones you found.
+              </p>
+              <button
+                class="spread"
+                type="button"
+                data-photo
+                aria-label="Enlarge Chirp, Jelly, Click and Wisp in a Bell Parade"
+              >
+                <img
+                  src="site/stills/parade.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="Chirp, Jelly, Click and Wisp in a Bell Parade"
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <h3>Four ways to ring</h3>
+              <ul class="powers">
+                <li>
+                  <b>Bounce.</b> Land on the cap of a desk bell, singing bowl, boxing bell or crystal bell. Hold jump
+                  for a higher spring. Running straight past one keeps you on the ground.
+                </li>
+                <li>
+                  <b>Blast.</b> Ring a cowbell, temple bell, train bell or cathedral bell. The wave hits nearby foes
+                  and turns red orbs into notes. You can set it off again after a short rest.
+                </li>
+                <li>
+                  <b>Dash.</b> A bicycle bell, wind bell, fire alarm or set of tubular bells gives you another dash
+                  and air jump. Touch it for 1.5 seconds of extra speed, even if you already shot it.
+                </li>
+                <li>
+                  <b>Call.</b> The school bell, sleigh bell, telephone and wedding bells each call a different friend.
+                  Your friend stays for the stage.
+                </li>
+              </ul>
+              <aside class="callout">
+                <strong>Start a Bell Parade.</strong> Ring all four in one visit for 2,000 extra points, a heart and
+                eight seconds with all four friends. Try <kbd>L</kbd> below the school bell in Morning Glory when the
+                meter is full.
+              </aside>
+              <p>
+                <a href="#vaults">Find the twelve secret rooms</a> and build a Crown Rail. Looking for the ones with
+                wings? <a href="#wild">Play the 16 Wild Bells</a> or <a href="#lookout">take the Grand Tour</a>.
+              </p>
+              <h3>Where the bells are</h3>
+              <p>
+                Pause to check the route. The left panel shows how far you’ve come and which way to go for each bell.
+                <strong>Rung</strong> means you’ve hit it this visit. The right panel shows your saved total toward
+                the world’s Great Bell.
+              </p>
+              <p>
+                These percentages follow the progress bar above the game. Read across each stage from Bounce to Call.
+                Tap a bell at the top of a column to hear it. Find all 12 instruments in a world, across as many
+                visits as you like, to play its Great Bell on the sixth page of the
+                <a href="index.html#tower-16">Bell Tower</a>.
+              </p>
+              <div class="quartet-entry" id="bells-1">
+                <div class="quartet-heading">
+                  <span class="relic f0" aria-hidden="true"
+                    ><img src="assets/bellpets.webp" loading="lazy" alt=""
+                  /></span>
+                  <div>
+                    <h3>Chime Valley</h3>
+                    <p>Chirp fires twin petals.</p>
+                  </div>
+                  <button
+                    type="button"
+                    class="great-tone"
+                    title="Play Daybreak"
+                    data-bell="20"
+                    aria-label="Play Daybreak"
+                  >
+                    <span class="relic f0"><img alt="" loading="lazy" src="assets/greatbells.webp" /></span>Daybreak
+                  </button>
+                </div>
+                <table class="bell-table" aria-label="Chime Valley instrument locations">
+                  <thead>
+                    <tr>
+                      <th scope="col">Stage</th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="0"
+                          title="Play Desk bell"
+                          aria-label="Play Desk bell · Bounce"
+                        >
+                          <span class="relic f0"
+                            ><img loading="lazy" alt="Desk bell" src="assets/sunbells.webp" /></span
+                          >Bounce
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button type="button" data-bell="1" title="Play Cowbell" aria-label="Play Cowbell · Blast">
+                          <span class="relic f1"><img loading="lazy" alt="Cowbell" src="assets/sunbells.webp" /></span
+                          >Blast
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="2"
+                          title="Play Bicycle bell"
+                          aria-label="Play Bicycle bell · Dash"
+                        >
+                          <span class="relic f2"
+                            ><img loading="lazy" alt="Bicycle bell" src="assets/sunbells.webp" /></span
+                          >Dash
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="3"
+                          title="Play School bell"
+                          aria-label="Play School bell · Call"
+                        >
+                          <span class="relic f3"
+                            ><img loading="lazy" alt="School bell" src="assets/sunbells.webp" /></span
+                          >Call
+                        </button>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">1-1 <span>Morning Glory</span></th>
+                      <td>3%</td>
+                      <td>12%</td>
+                      <td>22%</td>
+                      <td>44%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">1-2 <span>Windmill Run</span></th>
+                      <td>9%</td>
+                      <td>26%</td>
+                      <td>52%</td>
+                      <td>78%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">1-3 <span>Alarm Above</span></th>
+                      <td>2%</td>
+                      <td>13%</td>
+                      <td>47%</td>
+                      <td>70%</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <output aria-live="polite">Tap a bell to play</output>
+              </div>
+              <div class="quartet-entry" id="bells-2">
+                <div class="quartet-heading">
+                  <span class="relic f1" aria-hidden="true"
+                    ><img src="assets/bellpets.webp" loading="lazy" alt=""
+                  /></span>
+                  <div>
+                    <h3>Moonlit Grove</h3>
+                    <p>Jelly catches orbs in bubbles.</p>
+                  </div>
+                  <button
+                    type="button"
+                    class="great-tone"
+                    title="Play Moondrop"
+                    data-bell="21"
+                    aria-label="Play Moondrop"
+                  >
+                    <span class="relic f1"><img alt="" loading="lazy" src="assets/greatbells.webp" /></span>Moondrop
+                  </button>
+                </div>
+                <table class="bell-table" aria-label="Moonlit Grove instrument locations">
+                  <thead>
+                    <tr>
+                      <th scope="col">Stage</th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="4"
+                          title="Play Singing bowl"
+                          aria-label="Play Singing bowl · Bounce"
+                        >
+                          <span class="relic f0"
+                            ><img loading="lazy" alt="Singing bowl" src="assets/moonbells.webp" /></span
+                          >Bounce
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="5"
+                          title="Play Temple bell"
+                          aria-label="Play Temple bell · Blast"
+                        >
+                          <span class="relic f1"
+                            ><img loading="lazy" alt="Temple bell" src="assets/moonbells.webp" /></span
+                          >Blast
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button type="button" data-bell="6" title="Play Wind bell" aria-label="Play Wind bell · Dash">
+                          <span class="relic f2"
+                            ><img loading="lazy" alt="Wind bell" src="assets/moonbells.webp" /></span
+                          >Dash
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="7"
+                          title="Play Sleigh bell"
+                          aria-label="Play Sleigh bell · Call"
+                        >
+                          <span class="relic f3"
+                            ><img loading="lazy" alt="Sleigh bell" src="assets/moonbells.webp" /></span
+                          >Call
+                        </button>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">2-1 <span>Firefly Hollow</span></th>
+                      <td>3%</td>
+                      <td>19%</td>
+                      <td>46%</td>
+                      <td>60%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">2-2 <span>Vanishing Trail</span></th>
+                      <td>2%</td>
+                      <td>9%</td>
+                      <td>24%</td>
+                      <td>45%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">2-3 <span>Silk and Shadow</span></th>
+                      <td>1%</td>
+                      <td>24%</td>
+                      <td>45%</td>
+                      <td>75%</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <output aria-live="polite">Tap a bell to play</output>
+              </div>
+              <div class="quartet-entry" id="bells-3">
+                <div class="quartet-heading">
+                  <span class="relic f2" aria-hidden="true"
+                    ><img src="assets/bellpets.webp" loading="lazy" alt=""
+                  /></span>
+                  <div>
+                    <h3>Brassworks</h3>
+                    <p>Click sends gears through a line of foes.</p>
+                  </div>
+                  <button
+                    type="button"
+                    class="great-tone"
+                    title="Play Fireheart"
+                    data-bell="22"
+                    aria-label="Play Fireheart"
+                  >
+                    <span class="relic f2"><img alt="" loading="lazy" src="assets/greatbells.webp" /></span>Fireheart
+                  </button>
+                </div>
+                <table class="bell-table" aria-label="Brassworks instrument locations">
+                  <thead>
+                    <tr>
+                      <th scope="col">Stage</th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="8"
+                          title="Play Boxing bell"
+                          aria-label="Play Boxing bell · Bounce"
+                        >
+                          <span class="relic f0"
+                            ><img loading="lazy" alt="Boxing bell" src="assets/forgebells.webp" /></span
+                          >Bounce
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="9"
+                          title="Play Train bell"
+                          aria-label="Play Train bell · Blast"
+                        >
+                          <span class="relic f1"
+                            ><img loading="lazy" alt="Train bell" src="assets/forgebells.webp" /></span
+                          >Blast
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="10"
+                          title="Play Fire alarm"
+                          aria-label="Play Fire alarm · Dash"
+                        >
+                          <span class="relic f2"
+                            ><img loading="lazy" alt="Fire alarm" src="assets/forgebells.webp" /></span
+                          >Dash
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="11"
+                          title="Play Telephone"
+                          aria-label="Play Telephone · Call"
+                        >
+                          <span class="relic f3"
+                            ><img loading="lazy" alt="Telephone" src="assets/forgebells.webp" /></span
+                          >Call
+                        </button>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">3-1 <span>Copper Express</span></th>
+                      <td>3%</td>
+                      <td>17%</td>
+                      <td>33%</td>
+                      <td>56%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">3-2 <span>Overtime</span></th>
+                      <td>2%</td>
+                      <td>8%</td>
+                      <td>31%</td>
+                      <td>44%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">3-3 <span>Furnace Beat</span></th>
+                      <td>3%</td>
+                      <td>13%</td>
+                      <td>35%</td>
+                      <td>54%</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <output aria-live="polite">Tap a bell to play</output>
+              </div>
+              <div class="quartet-entry" id="bells-4">
+                <div class="quartet-heading">
+                  <span class="relic f3" aria-hidden="true"
+                    ><img src="assets/bellpets.webp" loading="lazy" alt=""
+                  /></span>
+                  <div>
+                    <h3>Starfall Spire</h3>
+                    <p>Wisp fires seeking stars.</p>
+                  </div>
+                  <button
+                    type="button"
+                    class="great-tone"
+                    title="Play Eclipse"
+                    data-bell="23"
+                    aria-label="Play Eclipse"
+                  >
+                    <span class="relic f3"><img alt="" loading="lazy" src="assets/greatbells.webp" /></span>Eclipse
+                  </button>
+                </div>
+                <table class="bell-table" aria-label="Starfall Spire instrument locations">
+                  <thead>
+                    <tr>
+                      <th scope="col">Stage</th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="12"
+                          title="Play Crystal bell"
+                          aria-label="Play Crystal bell · Bounce"
+                        >
+                          <span class="relic f0"
+                            ><img loading="lazy" alt="Crystal bell" src="assets/starbells.webp" /></span
+                          >Bounce
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="13"
+                          title="Play Cathedral bell"
+                          aria-label="Play Cathedral bell · Blast"
+                        >
+                          <span class="relic f1"
+                            ><img loading="lazy" alt="Cathedral bell" src="assets/starbells.webp" /></span
+                          >Blast
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="14"
+                          title="Play Tubular bells"
+                          aria-label="Play Tubular bells · Dash"
+                        >
+                          <span class="relic f2"
+                            ><img loading="lazy" alt="Tubular bells" src="assets/starbells.webp" /></span
+                          >Dash
+                        </button>
+                      </th>
+                      <th scope="col">
+                        <button
+                          type="button"
+                          data-bell="15"
+                          title="Play Wedding bells"
+                          aria-label="Play Wedding bells · Call"
+                        >
+                          <span class="relic f3"
+                            ><img loading="lazy" alt="Wedding bells" src="assets/starbells.webp" /></span
+                          >Call
+                        </button>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">4-1 <span>Cloud Cathedral</span></th>
+                      <td>4%</td>
+                      <td>16%</td>
+                      <td>32%</td>
+                      <td>53%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">4-2 <span>The Last Ascent</span></th>
+                      <td>1%</td>
+                      <td>9%</td>
+                      <td>33%</td>
+                      <td>48%</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">4-3 <span>Midnight Toll</span></th>
+                      <td>4%</td>
+                      <td>20%</td>
+                      <td>36%</td>
+                      <td>65%</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <output aria-live="polite">Tap a bell to play</output>
+              </div>
+              <aside class="callout">
+                <strong>Two quick jumps.</strong> In Silk and Shadow, jump the moment you start running to catch the
+                singing bowl. In Copper Express, take the speed boost and jump at the fourth note to ring the boxing
+                bell above the first ram. Keep firing through both jumps.
+              </aside>
+              <h3 id="vaults">The twelve secret rooms</h3>
+              <p>
+                <strong>Try the Apple bell.</strong> Start <a href="index.html#stage-1">Morning Glory</a>, hold
+                <kbd>D</kbd> and <kbd>J</kbd>, and jump the first three gaps. At 29%, the music staff sends you toward
+                an arch. Hit the red Apple bell or jump into it. Once the doors slide apart, press <kbd>S</kbd> or
+                <kbd>↓</kbd> under the arch to enter Cider Cellar. On touch or gamepad, use Down. Keep running to skip
+                it.
+              </p>
+              <button
+                class="spread"
+                type="button"
+                data-video="vaults"
+                aria-label="Watch the 19-second Cider Cellar walkthrough"
+              >
+                <img
+                  src="site/stills/apple-door.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="An open arch in Morning Glory. The Apple bell hangs above Belle."
+                />
+                <span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-play" /></svg>Inside Cider Cellar · 0:19</span
+                >
+              </button>
+              <p>
+                Every campaign stage has a different key at its first checkpoint. Pause to see its location in the
+                lower left. The little key on the progress bar marks the arch.
+              </p>
+              <h3 id="switches">Switch bells</h3>
+              <p>
+                Hold Fire, touch a bell or send a charged Ring through it. If you’re automatically tracking an enemy,
+                an extra note rings a nearby switch. The dotted line shows what will move. You can use all four
+                switches outside, too.
+              </p>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-31">Switch bells · Set 11</a></h4>
+                <div class="check-bells" role="group" aria-label="Play switch bells">
+                  <button
+                    type="button"
+                    data-bell="40"
+                    data-sight="Wait on the lift for a ride to the next ledge."
+                    title="Wait on the lift for a ride to the next ledge."
+                    aria-label="Play Lift bell · Wait on the lift for a ride to the next ledge."
+                  >
+                    <span class="relic f0"><img loading="lazy" alt="" src="assets/switchbells.webp" /></span>Lift
+                    bell<small>Ride up</small>
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="41"
+                    data-sight="Three platforms grow. Land on any one flower to light the set."
+                    title="Three platforms grow. Land on any one flower to light the set."
+                    aria-label="Play Bloom bell · Three platforms grow. Land on any one flower to light the set."
+                  >
+                    <span class="relic f1"><img loading="lazy" alt="" src="assets/switchbells.webp" /></span>Bloom
+                    bell<small>Grow steps</small>
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="42"
+                    data-sight="Board at the near dock. Ride to the far bank and jump off."
+                    title="Board at the near dock. Ride to the far bank and jump off."
+                    aria-label="Play Ferry bell · Board at the near dock. Ride to the far bank and jump off."
+                  >
+                    <span class="relic f2"><img loading="lazy" alt="" src="assets/switchbells.webp" /></span>Ferry
+                    bell<small>Catch a boat</small>
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="43"
+                    data-sight="Freeze the traps and run across the ice."
+                    title="Freeze the traps and run across the ice."
+                    aria-label="Play Frost bell · Freeze the traps and run across the ice."
+                  >
+                    <span class="relic f3"><img loading="lazy" alt="" src="assets/switchbells.webp" /></span>Frost
+                    bell<small>Freeze traps</small>
+                  </button>
+                </div>
+                <output aria-live="polite">Tap a switch for riding tips.</output>
+              </div>
+              <p>
+                <strong>Follow the down arrows.</strong> Each landing turns a dot at the top of the screen into a gold
+                star. Light every crossing to release the crown on the right. The first trip on a lift or ferry waits
+                for you. Keep holding right to ride safely to the next landing. Jump or dash to leave early. For a
+                fast run, hold right and fire, then jump at the flowers.
+              </p>
+              <p>
+                Your stage timer stops inside. A fall brings you back to solid ground without taking a heart. For an
+                early exit, press Down in the left doorway or pause and choose <strong>Return to stage</strong>. The
+                room resets when you leave.
+              </p>
+              <aside class="callout">
+                <strong>Build a Crown Rail.</strong> Touch the crown to return with a full health bar, a shield, full
+                charge and 2,500 points. Hold right and jump as you leave the arch to catch the new gold staff. The
+                rail stays in this stage on future visits, even if you skip the room. You can claim the bonus once per
+                stage attempt.
+              </aside>
+              <p>
+                <strong>Play the rail.</strong> Ride through all eight little bells to hear the stage’s Echo tune. The
+                last note sends out a free Ring and calls up the local Wild Bell display. Watch for the rainbow over
+                Morning Glory. To earn the Wild Star itself, follow the flock from the winged bell.
+              </p>
+              <button
+                class="spread"
+                type="button"
+                data-photo
+                aria-label="Enlarge the new Crown Rail in Morning Glory"
+              >
+                <img
+                  loading="lazy"
+                  src="site/stills/crown-rail.webp"
+                  alt="Belle races above Chime Valley on the gold staff she built."
+                  width="1280"
+                  height="720"
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <p>
+                Look up after you leave. Each key joins an airship that sails through all three stages of its world.
+                Return all three keys to put a crown on the sail. You can watch the ship at the
+                <a href="index.html#lookout-1">Lookout</a>, too.
+              </p>
+              <h3>Key bells and routes</h3>
+              <p>
+                Choose a bell to hear it and see the platforms in crossing order. The percentages mark the first
+                checkpoint in each stage. A crown on Level Select means you’ve built that rail.
+              </p>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-34">First doors · Set 12</a></h4>
+                <div class="check-bells" role="group" aria-label="Play first doors">
+                  <button
+                    type="button"
+                    id="key-1"
+                    aria-pressed="false"
+                    data-bell="44"
+                    data-sight="Morning Glory at 29% · Lift → Bloom → Ferry"
+                    title="Morning Glory at 29% · Lift → Bloom → Ferry"
+                    aria-label="Play Apple bell · Morning Glory at 29% · Lift → Bloom → Ferry"
+                  >
+                    <span class="relic f0"><img loading="lazy" alt="" src="assets/keybells1.webp" /></span>Apple
+                    bell<small>Cider Cellar<br />1-1 · 29%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-4"
+                    aria-pressed="false"
+                    data-bell="45"
+                    data-sight="Firefly Hollow at 34% · Bloom → Bloom → Lift"
+                    title="Firefly Hollow at 34% · Bloom → Bloom → Lift"
+                    aria-label="Play Acorn bell · Firefly Hollow at 34% · Bloom → Bloom → Lift"
+                  >
+                    <span class="relic f1"><img loading="lazy" alt="" src="assets/keybells1.webp" /></span>Acorn
+                    bell<small>Acorn Hall<br />2-1 · 34%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-7"
+                    aria-pressed="false"
+                    data-bell="46"
+                    data-sight="Copper Express at 31% · Lift → Frost → Lift → Frost"
+                    title="Copper Express at 31% · Lift → Frost → Lift → Frost"
+                    aria-label="Play Piston bell · Copper Express at 31% · Lift → Frost → Lift → Frost"
+                  >
+                    <span class="relic f2"><img loading="lazy" alt="" src="assets/keybells1.webp" /></span>Piston
+                    bell<small>Piston Pit<br />3-1 · 31%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-10"
+                    aria-pressed="false"
+                    data-bell="47"
+                    data-sight="Cloud Cathedral at 30% · Ferry → Lift → Bloom → Ferry"
+                    title="Cloud Cathedral at 30% · Ferry → Lift → Bloom → Ferry"
+                    aria-label="Play Crescent bell · Cloud Cathedral at 30% · Ferry → Lift → Bloom → Ferry"
+                  >
+                    <span class="relic f3"><img loading="lazy" alt="" src="assets/keybells1.webp" /></span>Crescent
+                    bell<small>Moon Well<br />4-1 · 30%</small>
+                  </button>
+                </div>
+                <output aria-live="polite">Choose a key to see the room and its route.</output>
+                <button class="spread" type="button" data-photo aria-label="Enlarge the room preview">
+                  <img
+                    src="site/stills/vault-1.webp"
+                    alt="Cider Cellar"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                  /><span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+              </div>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-37">Second doors · Set 13</a></h4>
+                <div class="check-bells" role="group" aria-label="Play second doors">
+                  <button
+                    type="button"
+                    id="key-2"
+                    aria-pressed="false"
+                    data-bell="48"
+                    data-sight="Windmill Run at 33% · Ferry → Bloom → Lift → Ferry"
+                    title="Windmill Run at 33% · Ferry → Bloom → Lift → Ferry"
+                    aria-label="Play Mill bell · Windmill Run at 33% · Ferry → Bloom → Lift → Ferry"
+                  >
+                    <span class="relic f0"><img loading="lazy" alt="" src="assets/keybells2.webp" /></span>Mill
+                    bell<small>Windmill Loft<br />1-2 · 33%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-5"
+                    aria-pressed="false"
+                    data-bell="49"
+                    data-sight="Vanishing Trail at 30% · Frost → Ferry → Bloom → Frost"
+                    title="Vanishing Trail at 30% · Frost → Ferry → Bloom → Frost"
+                    aria-label="Play Dew bell · Vanishing Trail at 30% · Frost → Ferry → Bloom → Frost"
+                  >
+                    <span class="relic f1"><img loading="lazy" alt="" src="assets/keybells2.webp" /></span>Dew
+                    bell<small>Dewdrop Grotto<br />2-2 · 30%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-8"
+                    aria-pressed="false"
+                    data-bell="50"
+                    data-sight="Overtime at 28% · Ferry → Frost → Lift → Bloom"
+                    title="Overtime at 28% · Ferry → Frost → Lift → Bloom"
+                    aria-label="Play Dynamo bell · Overtime at 28% · Ferry → Frost → Lift → Bloom"
+                  >
+                    <span class="relic f2"><img loading="lazy" alt="" src="assets/keybells2.webp" /></span>Dynamo
+                    bell<small>Dynamo Lab<br />3-2 · 28%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-11"
+                    aria-pressed="false"
+                    data-bell="51"
+                    data-sight="The Last Ascent at 31% · Bloom → Ferry → Lift → Ferry → Frost"
+                    title="The Last Ascent at 31% · Bloom → Ferry → Lift → Ferry → Frost"
+                    aria-label="Play Zephyr bell · The Last Ascent at 31% · Bloom → Ferry → Lift → Ferry → Frost"
+                  >
+                    <span class="relic f3"><img loading="lazy" alt="" src="assets/keybells2.webp" /></span>Zephyr
+                    bell<small>Cloud Harbor<br />4-2 · 31%</small>
+                  </button>
+                </div>
+                <output aria-live="polite">Choose a key to see the room and its route.</output>
+                <button class="spread" type="button" data-photo aria-label="Enlarge the room preview">
+                  <img
+                    src="site/stills/vault-2.webp"
+                    alt="Windmill Loft"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                  /><span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+              </div>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-40">Final doors · Set 14</a></h4>
+                <div class="check-bells" role="group" aria-label="Play final doors">
+                  <button
+                    type="button"
+                    id="key-3"
+                    aria-pressed="false"
+                    data-bell="52"
+                    data-sight="Alarm Above at 22% · Frost → Lift → Ferry → Lift"
+                    title="Alarm Above at 22% · Frost → Lift → Ferry → Lift"
+                    aria-label="Play Hourglass bell · Alarm Above at 22% · Frost → Lift → Ferry → Lift"
+                  >
+                    <span class="relic f0"><img loading="lazy" alt="" src="assets/keybells3.webp" /></span>Hourglass
+                    bell<small>Clock Vault<br />1-3 · 22%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-6"
+                    aria-pressed="false"
+                    data-bell="53"
+                    data-sight="Silk and Shadow at 29% · Bloom → Lift → Ferry → Frost → Bloom"
+                    title="Silk and Shadow at 29% · Bloom → Lift → Ferry → Frost → Bloom"
+                    aria-label="Play Spider bell · Silk and Shadow at 29% · Bloom → Lift → Ferry → Frost → Bloom"
+                  >
+                    <span class="relic f1"><img loading="lazy" alt="" src="assets/keybells3.webp" /></span>Spider
+                    bell<small>Silk Library<br />2-3 · 29%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-9"
+                    aria-pressed="false"
+                    data-bell="54"
+                    data-sight="Furnace Beat at 31% · Frost → Lift → Bloom → Frost → Ferry"
+                    title="Furnace Beat at 31% · Frost → Lift → Bloom → Frost → Ferry"
+                    aria-label="Play Magma bell · Furnace Beat at 31% · Frost → Lift → Bloom → Frost → Ferry"
+                  >
+                    <span class="relic f2"><img loading="lazy" alt="" src="assets/keybells3.webp" /></span>Magma
+                    bell<small>Lava Locks<br />3-3 · 31%</small>
+                  </button>
+                  <button
+                    type="button"
+                    id="key-12"
+                    aria-pressed="false"
+                    data-bell="55"
+                    data-sight="Midnight Toll at 25% · Lift → Bloom → Frost → Ferry → Lift"
+                    title="Midnight Toll at 25% · Lift → Bloom → Frost → Ferry → Lift"
+                    aria-label="Play Crown bell · Midnight Toll at 25% · Lift → Bloom → Frost → Ferry → Lift"
+                  >
+                    <span class="relic f3"><img loading="lazy" alt="" src="assets/keybells3.webp" /></span>Crown
+                    bell<small>Crown Treasury<br />4-3 · 25%</small>
+                  </button>
+                </div>
+                <output aria-live="polite">Choose a key to see the room and its route.</output>
+                <button class="spread" type="button" data-photo aria-label="Enlarge the room preview">
+                  <img
+                    src="site/stills/vault-3.webp"
+                    alt="Clock Vault"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                  /><span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+              </div>
+              <h3 id="wild">Wild Bells</h3>
+              <p>
+                A pair of white wings gives them away. There’s one in each stage and race. Touch it, shoot it or use a
+                charged Ring. Watch for a change in the sky and listen for the first note of the chase.
+              </p>
+              <button class="spread" type="button" data-photo aria-label="Enlarge the winged bell chase">
+                <img
+                  src="site/stills/wild-0.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="The Bee bell sends a swarm over the rainbow as Belle catches little winged bells."
+                />
+                <span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <p>
+                <strong>Keep moving right.</strong> Catch eight little bells in seven seconds. They’ll swoop down to
+                you on either path. Dashes, rail rides and jumps all count. Follow the eight lights above Belle. Each
+                new catch is worth 100 points. The last one adds another 1,700 for a total of 2,500.
+              </p>
+              <p>
+                Each complete flock earns a <strong>Wild Star</strong>. It saves right away. If time runs out, turn
+                back and ring the big one again. Pause to see its direction and position. In Bell Run, look at 4%,
+                28%, 52% and 77% for a second chance at each world’s first star. These chases are separate from your
+                16 route instruments.
+              </p>
+              <p>
+                Play all sixteen in the Bell Tower from the start. Pick a set below to go straight to those pads. Each
+                percentage is the bell’s position in its home stage or race.
+              </p>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-19">Dawn · Set 7</a></h4>
+                <div class="check-bells" role="group" aria-label="Play Dawn bells">
+                  <button
+                    type="button"
+                    data-bell="24"
+                    data-sight="Bees trace a rainbow above the train."
+                    title="Bees trace a rainbow above the train."
+                    aria-label="Play Bee bell in Morning Glory at 7%"
+                  >
+                    <span class="relic f0"><img src="assets/wild1.webp" alt="" loading="lazy" /></span>Bee bell<small
+                      >Morning Glory<br />7%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="25"
+                    data-sight="Lilies rise with the lanterns."
+                    title="Lilies rise with the lanterns."
+                    aria-label="Play Lily bell in Firefly Hollow at 9%"
+                  >
+                    <span class="relic f1"><img src="assets/wild1.webp" alt="" loading="lazy" /></span>Lily bell<small
+                      >Firefly Hollow<br />9%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="26"
+                    data-sight="Watch a second tramline light up."
+                    title="Watch a second tramline light up."
+                    aria-label="Play Tram bell in Copper Express at 8%"
+                  >
+                    <span class="relic f2"><img src="assets/wild1.webp" alt="" loading="lazy" /></span>Tram bell<small
+                      >Copper Express<br />8%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="27"
+                    data-sight="Comets streak past the spires."
+                    title="Comets streak past the spires."
+                    aria-label="Play Comet bell in Cloud Cathedral at 9%"
+                  >
+                    <span class="relic f3"><img src="assets/wild1.webp" alt="" loading="lazy" /></span>Comet
+                    bell<small>Cloud Cathedral<br />9%</small>
+                  </button>
+                </div>
+                <output aria-live="polite">Tap a bell to hear it</output>
+              </div>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-22">Noon · Set 8</a></h4>
+                <div class="check-bells" role="group" aria-label="Play Noon bells">
+                  <button
+                    type="button"
+                    data-bell="28"
+                    data-sight="Sheep race past the turning sails."
+                    title="Sheep race past the turning sails."
+                    aria-label="Play Alpine bell in Windmill Run at 6%"
+                  >
+                    <span class="relic f0"><img src="assets/wild2.webp" alt="" loading="lazy" /></span>Alpine
+                    bell<small>Windmill Run<br />6%</small>
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="29"
+                    data-sight="Frogs sing from floating lily pads."
+                    title="Frogs sing from floating lily pads."
+                    aria-label="Play Frog bell in Vanishing Trail at 11%"
+                  >
+                    <span class="relic f1"><img src="assets/wild2.webp" alt="" loading="lazy" /></span>Frog bell<small
+                      >Vanishing Trail<br />11%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="30"
+                    data-sight="Lightning dances over the tracks."
+                    title="Lightning dances over the tracks."
+                    aria-label="Play Storm bell in Overtime at 9%"
+                  >
+                    <span class="relic f2"><img src="assets/wild2.webp" alt="" loading="lazy" /></span>Storm
+                    bell<small>Overtime<br />9%</small>
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="31"
+                    data-sight="Golden ships join the fleet."
+                    title="Golden ships join the fleet."
+                    aria-label="Play Airship bell in The Last Ascent at 7%"
+                  >
+                    <span class="relic f3"><img src="assets/wild2.webp" alt="" loading="lazy" /></span>Airship
+                    bell<small>The Last Ascent<br />7%</small>
+                  </button>
+                </div>
+                <output aria-live="polite">Tap a bell to hear it</output>
+              </div>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-25">Dusk · Set 9</a></h4>
+                <div class="check-bells" role="group" aria-label="Play Dusk bells">
+                  <button
+                    type="button"
+                    data-bell="32"
+                    data-sight="Five bells swing over the town."
+                    title="Five bells swing over the town."
+                    aria-label="Play Carillon in Alarm Above at 9%"
+                  >
+                    <span class="relic f0"><img src="assets/wild3.webp" alt="" loading="lazy" /></span>Carillon<small
+                      >Alarm Above<br />9%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="33"
+                    data-sight="Moths trace a figure eight."
+                    title="Moths trace a figure eight."
+                    aria-label="Play Moth bell in Silk and Shadow at 11%"
+                  >
+                    <span class="relic f1"><img src="assets/wild3.webp" alt="" loading="lazy" /></span>Moth bell<small
+                      >Silk and Shadow<br />11%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="34"
+                    data-sight="Gold fountains rise from the forge."
+                    title="Gold fountains rise from the forge."
+                    aria-label="Play Lava bell in Furnace Beat at 11%"
+                  >
+                    <span class="relic f2"><img src="assets/wild3.webp" alt="" loading="lazy" /></span>Lava bell<small
+                      >Furnace Beat<br />11%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="35"
+                    data-sight="Petals pour from the rose window."
+                    title="Petals pour from the rose window."
+                    aria-label="Play Rose bell in Midnight Toll at 9%"
+                  >
+                    <span class="relic f3"><img src="assets/wild3.webp" alt="" loading="lazy" /></span>Rose bell<small
+                      >Midnight Toll<br />9%</small
+                    >
+                  </button>
+                </div>
+                <output aria-live="polite">Tap a bell to hear it</output>
+              </div>
+              <div class="quartet-entry wild-play">
+                <h4><a href="index.html#tower-28">Races · Set 10</a></h4>
+                <div class="check-bells" role="group" aria-label="Play Races bells">
+                  <button
+                    type="button"
+                    data-bell="36"
+                    data-sight="Dolphins dive between the boats."
+                    title="Dolphins dive between the boats."
+                    aria-label="Play Buoy bell in Citrus Coast at 10%"
+                  >
+                    <span class="relic f0"><img src="assets/wild4.webp" alt="" loading="lazy" /></span>Buoy bell<small
+                      >Citrus Coast<br />10%</small
+                    >
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="37"
+                    data-sight="Fireworks fill the harbor."
+                    title="Fireworks fill the harbor."
+                    aria-label="Play Ferris bell in Neon Narrows at 10%"
+                  >
+                    <span class="relic f1"><img src="assets/wild4.webp" alt="" loading="lazy" /></span>Ferris
+                    bell<small>Neon Narrows<br />10%</small>
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="38"
+                    data-sight="Green lights call in the express."
+                    title="Green lights call in the express."
+                    aria-label="Play Signal bell in Boiler Bend at 10%"
+                  >
+                    <span class="relic f2"><img src="assets/wild4.webp" alt="" loading="lazy" /></span>Signal
+                    bell<small>Boiler Bend<br />10%</small>
+                  </button>
+                  <button
+                    type="button"
+                    data-bell="39"
+                    data-sight="Giant snowflakes spin over the pass."
+                    title="Giant snowflakes spin over the pass."
+                    aria-label="Play Snow bell in Aurora Pass at 6%"
+                  >
+                    <span class="relic f3"><img src="assets/wild4.webp" alt="" loading="lazy" /></span>Snow bell<small
+                      >Aurora Pass<br />6%</small
+                    >
+                  </button>
+                </div>
+                <output aria-live="polite">Tap a bell to hear it</output>
+              </div>
+              <h3 id="lookout">Lookout and Grand Tour</h3>
+              <p>
+                <a href="index.html#lookout">Head to Lookout</a> or press <kbd>O</kbd> on the title screen. Use the
+                left and right arrows to change scenes. Press <kbd>Space</kbd> or tap the bell to call out the local
+                wildlife, set off fireworks or light up the sky. Lookout is for exploring. Earn the stars in stages
+                and races.
+              </p>
+              <p>
+                <strong>Bring the bells home.</strong> Watch for your rescued bells in the sky next time you run
+                through their world. Ring a bell in the Lookout and they’ll fly past and answer in turn. Find all
+                three stage bells and the race bell in one world for a quartet with fireworks.
+              </p>
+              <button
+                class="spread"
+                type="button"
+                data-video="homecoming"
+                aria-label="Watch Homecoming, a Wild Bell chase and the four quartets"
+              >
+                <img
+                  src="site/stills/night.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="A flying jellyfish carries four Wild Bells through the fireworks at Neon Narrows."
+                />
+                <span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-play" /></svg
+                ></span>
+              </button>
+              <p>
+                <strong>Homecoming</strong> shows a chase through Morning Glory and all four quartets on a completed
+                save. The 32-second clip uses recorded keyboard inputs.
+              </p>
+              <p>
+                Choose <strong>Grand Tour</strong> to visit every scene in time with <em>Bell Street Shuffle</em>.
+                Press <kbd>T</kbd> or the controller’s X button to start or stop. You can also
+                <a href="site/grand-tour.mp4">watch the full tour offline</a>.
+              </p>
+              <h3 id="checkpoints">Checkpoint bells</h3>
+              <p>
+                Pass under a checkpoint to get a heart back and mark where you’ll restart. Each world sounds
+                different. Tap one to hear it.
+              </p>
+              <div class="quartet-entry">
+                <div class="check-bells" role="group" aria-label="Play a checkpoint bell">
+                  <button type="button" data-bell="16" aria-label="Play Alarm clock · Chime Valley">
+                    <span class="relic f0"><img src="assets/waybells.webp" alt="" loading="lazy" /></span>Alarm clock
+                  </button>
+                  <button type="button" data-bell="17" aria-label="Play Doorbell · Moonlit Grove">
+                    <span class="relic f1"><img src="assets/waybells.webp" alt="" loading="lazy" /></span>Doorbell
+                  </button>
+                  <button type="button" data-bell="18" aria-label="Play Ship’s bell · Brassworks">
+                    <span class="relic f2"><img src="assets/waybells.webp" alt="" loading="lazy" /></span>Ship’s bell
+                  </button>
+                  <button type="button" data-bell="19" aria-label="Play Liberty Bell · Starfall Spire">
+                    <span class="relic f3"><img src="assets/waybells.webp" alt="" loading="lazy" /></span>Liberty Bell
+                  </button>
+                </div>
+                <output aria-live="polite">Tap a bell to play</output>
+              </div>
+              <p>
+                Mix your own checkpoint tune in the <a href="index.html#tower-13">Bell Tower</a>. Play up to eight
+                notes in Free Play and select <strong>Set Chime</strong> with <kbd>C</kbd> or the Y button on a
+                controller. Your tune saves in this browser. Pick <strong>Use Default</strong> to bring the original
+                four checkpoint bells back.
+              </p>
+              <h3 id="piano">Piano bridges</h3>
+              <p>
+                Look for four tiny handbells over each of the last two gaps. Sound any one to lay down the whole
+                keyboard immediately. A bridge adds 400 points and 16 charge. The two bridges play the two halves of
+                that stage’s Echo tune.
+              </p>
+              <button
+                class="spread"
+                type="button"
+                data-photo
+                aria-label="Enlarge A line of little handbells opens a piano bridge"
+              >
+                <img
+                  src="site/stills/piano.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="A line of little handbells opens a piano bridge"
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <h3 id="bell-run">Bell Run</h3>
+              <p>
+                <a href="index.html#run">Play Bell Run</a> from the title screen. All four worlds flow into one course
+                with 16 instruments, eight piano bridges and three gold bells. The clock starts when you move or fire.
+                Your best run is the one with the most instruments. Time breaks a tie. Campaign progress and your best
+                race times stay separate.
+              </p>
+              <button class="spread" type="button" data-video="bell-run" aria-label="Watch Bell Run">
+                <img
+                  src="site/stills/bell-run.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="Belle racing through all four worlds"
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-play" /></svg> Watch Bell Run</span
+                >
+              </button>
+              <p>
+                The recorded run uses scripted keyboard presses in the game. It takes 29.37 seconds on the game clock,
+                rings all 16, catches four wild flocks, collects the three gold bells and takes no hits. Start with a
+                short hop onto the desk bell, then use long jumps and follow the blue sky bells.
+              </p>
+              <h3 id="tower">Bell Tower</h3>
+              <p>
+                <a href="index.html#tower">Enter Free Play</a>. Tap an instrument, press <kbd>A</kbd> <kbd>S</kbd>
+                <kbd>D</kbd> <kbd>F</kbd> or use <kbd>1</kbd> through <kbd>4</kbd>. On a controller, use the left
+                bumper, left trigger, right trigger and right bumper, in that order.
+              </p>
+              <button
+                class="spread"
+                type="button"
+                data-photo
+                aria-label="Enlarge An eight-note loop mixing bells from the valley and grove"
+              >
+                <img
+                  src="site/stills/tower.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="An eight-note loop mixing bells from the valley and grove"
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <p>
+                Use <kbd>Q</kbd> and <kbd>E</kbd> or the on-screen arrows to change sets. Your last eight strikes stay
+                in the slots. <kbd>Space</kbd> starts or stops a loop. Play over it without erasing the phrase. Stop
+                to edit, press Backspace to undo or choose Clear to start fresh.
+              </p>
+              <button
+                class="spread"
+                type="button"
+                data-photo
+                aria-label="Enlarge the four switch bells in the Bell Tower"
+              >
+                <img
+                  src="site/stills/tower-switch.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="Lift, Bloom, Ferry and Frost in the Bell Tower"
+                />
+                <span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <p>
+                Want to hear the vaults? Play the switches in set 11, then mix in the twelve keys from sets 12 to 14.
+              </p>
+              <p>
+                Try <kbd>A D S F</kbd> in Chime Valley. Switch to Moonlit Grove and play <kbd>F S D A</kbd>. Press
+                <kbd>C</kbd> to use the phrase at <a href="#checkpoints">checkpoints</a>. Clear empties the slots.
+                Your saved tune returns next time you open the Tower.
+              </p>
+              <p>
+                <strong>Echo Game.</strong> Press <kbd>R</kbd> or select Echo Game. Watch and listen, then play back
+                the first four notes, the second four and finally all eight. A missed note repeats just that phrase.
+                Space replays it. Earn one saved star per song, twelve in all. You can follow the lit bells with the
+                sound off.
+              </p>
+            </section>
+            <section class="chapter" id="cast">
+              <h2><span>06</span>The Belles</h2>
+
+              <p>
+                You start with 28 of the 30 Belles. Pick one portrait in each row on the
+                <a href="index.html#belles">website</a>, the title screen or the pause screen. Your last pick leads.
+                Turquoise marks your first partner and pink marks your second.
+              </p>
+              <button class="spread" type="button" data-photo aria-label="Enlarge the character picker">
+                <img
+                  src="site/stills/lineup.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="Vesper leads from row two. Belle, her partner, has the turquoise mark in row one."
+                />
+                <span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <h3>Play a trio</h3>
+              <p>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Duets.pdf" download>Get the cast and bell chart</a> with every
+                Belle’s portrait, key and signature move.
+              </p>
+              <p>
+                Press <kbd>R</kbd> to swap with the turquoise partner. Press <kbd>T</kbd> to bring the pink one to the
+                front and rotate all three, even while jumping or firing. You keep your speed, target, hearts,
+                companions and power-up. The number keys pick a different Belle in the active row. You can also click
+                either portrait by the hearts.
+              </p>
+              <p>
+                The first and second gold bells bring your partners into play. Each adds her signature shot when you
+                aim at a target. The leader handles jumps, dashes and continuous fire. Swap to Pogo to drop a ball on
+                a jump, or to Sable for claws on a dash.
+              </p>
+              <h3 id="soundcheck">Soundcheck</h3>
+              <p>
+                <a href="index.html#soundcheck">Open the practice room</a>, choose <strong>Soundcheck</strong> on the
+                title screen or pick <strong>Try trio</strong> on the website. Both partners join right away. The
+                targets return, the little numbers show damage and your hearts are safe. Ring to call the full choir.
+                The meter refills by itself.
+              </p>
+              <button class="spread" type="button" data-photo aria-label="Enlarge Soundcheck">
+                <img
+                  src="site/stills/soundcheck.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="Fern, Riff and Dottie in Soundcheck. Choose a new lead in the row below."
+                />
+                <span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <p>
+                Pick an unlocked portrait along the bottom to switch on the fly. Use Swap and Next by the hearts to
+                reach both other rows. Pause to reset the room or go back to the title. Your trio is saved. Practice
+                leaves your records and unlocks alone.
+              </p>
+              <aside class="callout">
+                <strong><a href="index.html#soundcheck-13-6-27">Try Fern, Riff and Dottie.</a></strong> Hit a foe with
+                an acorn. Tap <kbd>R</kbd> to throw a record while the sunflower keeps firing. Move sideways to guide
+                the record home. Press <kbd>T</kbd> to bring in Dottie and charge the next Ring with cowbells.
+              </aside>
+              <h3>Row one</h3>
+              <div class="guide-cast">
+                <div class="entry" id="belle-belle">
+                  <span class="entry-portrait" style="--tint: #ffdf43"
+                    ><span class="figure f0" aria-hidden="true"><img alt="" src="site/cast-a.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Belle <kbd>1</kbd></h3>
+                    <b>Rapid fire</b>
+                    <p>
+                      Try her first. Hold fire as you run away from a charging enemy. She’ll keep shooting behind her.
+                    </p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-bluebell">
+                  <span class="entry-portrait" style="--tint: #66dfff"
+                    ><span class="figure f1" aria-hidden="true"><img alt="" src="site/cast-a.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Bluebell <kbd>2</kbd></h3>
+                    <b>Chain spark</b>
+                    <p>Use your first hit to reach the next enemy around it. A tight swarm is your best target.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-rosie">
+                  <span class="entry-portrait" style="--tint: #ff92cb"
+                    ><span class="figure f2" aria-hidden="true"><img alt="" src="site/cast-a.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Rosie <kbd>3</kbd></h3>
+                    <b>Petal spread</b>
+                    <p>Stand back to cover several lanes. Move close to a guardian to land all three petals.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-jingle">
+                  <span class="entry-portrait" style="--tint: #58ef9c"
+                    ><span class="figure f3" aria-hidden="true"><img alt="" src="site/cast-a.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Jingle <kbd>4</kbd></h3>
+                    <b>Bass pierce</b>
+                    <p>Stay low and let the ground enemies line up before firing through the whole row.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-ember">
+                  <span class="entry-portrait" style="--tint: #ff8a55"
+                    ><span class="figure f4" aria-hidden="true"><img alt="" src="site/cast-b.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Ember <kbd>5</kbd></h3>
+                    <b>Fire splash</b>
+                    <p>Hit the middle of a cluster. The burst catches enemies above and below your line of fire.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-pearl">
+                  <span class="entry-portrait" style="--tint: #a7faff"
+                    ><span class="figure f5" aria-hidden="true"><img alt="" src="site/cast-b.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Pearl <kbd>6</kbd></h3>
+                    <b>Freeze &amp; shatter</b>
+                    <p>Freeze a foe, then hit it again to shatter it. Touching a frozen enemy also breaks the ice.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-riff">
+                  <span class="entry-portrait" style="--tint: #c99fff"
+                    ><span class="figure f6" aria-hidden="true"><img alt="" src="site/cast-b.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Riff <kbd>7</kbd></h3>
+                    <b>Vinyl return</b>
+                    <p>
+                      Step aside after you throw. The disc follows you home and can block an incoming orb on its
+                      return.
+                    </p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-zest">
+                  <span class="entry-portrait" style="--tint: #c5f04c"
+                    ><span class="figure f7" aria-hidden="true"><img alt="" src="site/cast-b.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Zest <kbd>8</kbd></h3>
+                    <b>Speed slice</b>
+                    <p>Keep running. At speed, your slices fire faster and cut straight through enemies.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-stella">
+                  <span class="entry-portrait" style="--tint: #fcabff"
+                    ><span class="figure f8" aria-hidden="true"><img alt="" src="site/cast-c.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Stella <kbd>9</kbd></h3>
+                    <b>Twin comets</b>
+                    <p>Her second comet can find a second target. Try her when threats arrive from both sides.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-tempo">
+                  <span class="entry-portrait" style="--tint: #4fffdf"
+                    ><span class="figure f9" aria-hidden="true"><img alt="" src="site/cast-c.webp" /></span
+                  ></span>
+                  <div>
+                    <h3>Tempo <kbd>0</kbd></h3>
+                    <b>Dash double</b>
+                    <p>
+                      Dash past a group to leave a firing double behind. Turn back and catch the group between you.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <aside class="callout" id="unlock">
+                <h3>Unlock Stella and Tempo</h3>
+                <p>
+                  <strong>Stella · 9</strong> joins after you collect all 36 campaign bells. Finish the stage to save
+                  any new finds. The three bells in each stage can come from different runs.
+                </p>
+                <p>
+                  <strong>Tempo · 0</strong> joins when you <a href="#races">beat all four rivals</a>. Races are open
+                  from the beginning. You can earn these two Belles in either order.
+                </p>
+              </aside>
+              <h3>Row two</h3>
+              <p>
+                With the starting trio, <kbd>R</kbd> brings Pip forward. All ten of these Belles are ready from your
+                first run.
+              </p>
+              <div class="guide-cast">
+                <div class="entry" id="belle-pip">
+                  <span class="entry-portrait" style="--tint: #ffa4ec">
+                    <span class="figure f0" aria-hidden="true"
+                      ><img alt="" src="site/cast-d.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Pip <kbd>1</kbd></h3>
+                    <b>Bubble guard</b>
+                    <p>
+                      Each bubble catches one incoming orb. Aim at the orb to turn the bubble into a bigger, stronger
+                      shot.
+                    </p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-honey">
+                  <span class="entry-portrait" style="--tint: #ffcf46">
+                    <span class="figure f1" aria-hidden="true"
+                      ><img alt="" src="site/cast-d.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Honey <kbd>2</kbd></h3>
+                    <b>Bee chase</b>
+                    <p>
+                      Two bees curve in from different angles. When one drops a foe, the other can chase the next.
+                    </p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-vesper">
+                  <span class="entry-portrait" style="--tint: #c7a8ff">
+                    <span class="figure f2" aria-hidden="true"
+                      ><img alt="" src="site/cast-d.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Vesper <kbd>3</kbd></h3>
+                    <b>Moonfall</b>
+                    <p>A direct hit calls down a second crescent from above. Aim high to catch a foe underneath.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-fern">
+                  <span class="entry-portrait" style="--tint: #83f483">
+                    <span class="figure f3" aria-hidden="true"
+                      ><img alt="" src="site/cast-d.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Fern <kbd>4</kbd></h3>
+                    <b>Sunflower</b>
+                    <p>Hits grow sunflowers. Each one fires up to two seeds at passing foes, even after you swap.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-marina">
+                  <span class="entry-portrait" style="--tint: #62f9ff">
+                    <span class="figure f4" aria-hidden="true"
+                      ><img alt="" src="site/cast-e.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Marina <kbd>5</kbd></h3>
+                    <b>Third wave</b>
+                    <p>Two drops, then a wave. The third shot rolls through enemies and clears orbs in its path.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-tinker">
+                  <span class="entry-portrait" style="--tint: #ffb976">
+                    <span class="figure f5" aria-hidden="true"
+                      ><img alt="" src="site/cast-e.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Tinker <kbd>6</kbd></h3>
+                    <b>Windup gears</b>
+                    <p>
+                      Hold fire. The gears speed up with each shot. The sixth gear and all that follow can pierce.
+                    </p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-pepper">
+                  <span class="entry-portrait" style="--tint: #ff8b6b">
+                    <span class="figure f6" aria-hidden="true"
+                      ><img alt="" src="site/cast-e.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Pepper <kbd>7</kbd></h3>
+                    <b>Hot trio</b>
+                    <p>Tap once for three quick chilies. The last one deals double damage. Hold fire to repeat.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-sable">
+                  <span class="entry-portrait" style="--tint: #ff96af">
+                    <span class="figure f7" aria-hidden="true"
+                      ><img alt="" src="site/cast-e.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Sable <kbd>8</kbd></h3>
+                    <b>Cat pounce</b>
+                    <p>Claws hit harder up close. Dash into the pack to send three more claws ahead of you.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-prism">
+                  <span class="entry-portrait" style="--tint: #ffb2fc">
+                    <span class="figure f8" aria-hidden="true"
+                      ><img alt="" src="site/cast-f.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Prism <kbd>9</kbd></h3>
+                    <b>Refraction</b>
+                    <p>On impact, the crystal splits into three shards. The middle one aims for a different enemy.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-pogo">
+                  <span class="entry-portrait" style="--tint: #ffbe4f">
+                    <span class="figure f9" aria-hidden="true"
+                      ><img alt="" src="site/cast-f.webp" loading="lazy"
+                    /></span>
+                  </span>
+                  <div>
+                    <h3>Pogo <kbd>0</kbd></h3>
+                    <b>Super bounce</b>
+                    <p>
+                      Striped balls skip off ledges. Jump or double jump to drop another ball onto the path below.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <h3>Row three</h3>
+              <p>
+                All ten are available immediately. From the starting trio, press <kbd>T</kbd> for Clara. Then use a
+                number to pick any of her row.
+              </p>
+              <div class="guide-cast">
+                <div class="entry" id="belle-clara">
+                  <span class="entry-portrait" style="--tint: #fff4ae"
+                    ><span class="figure f0" aria-hidden="true"
+                      ><img alt="" src="site/cast-g.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Clara <kbd>1</kbd></h3>
+                    <b>Halo guard</b>
+                    <p>Fire through incoming red orbs to grow the halo. Each catch adds one damage, up to six.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-roxy">
+                  <span class="entry-portrait" style="--tint: #ff729e"
+                    ><span class="figure f1" aria-hidden="true"
+                      ><img alt="" src="site/cast-g.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Roxy <kbd>2</kbd></h3>
+                    <b>Power chord</b>
+                    <p>Hold fire for four beats. The last is a wide piercing chord that hits for four.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-mochi">
+                  <span class="entry-portrait" style="--tint: #72ffd5"
+                    ><span class="figure f2" aria-hidden="true"
+                      ><img alt="" src="site/cast-g.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Mochi <kbd>3</kbd></h3>
+                    <b>Sticky mochi</b>
+                    <p>Rice cakes cling for a fifth of a second, then burst and splash jam over nearby foes.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-bongo">
+                  <span class="entry-portrait" style="--tint: #ffad45"
+                    ><span class="figure f3" aria-hidden="true"
+                      ><img alt="" src="site/cast-g.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Bongo <kbd>4</kbd></h3>
+                    <b>Drum stomp</b>
+                    <p>Land hard to send two beats racing along the ground. A Bell Drop makes both stronger.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-coda">
+                  <span class="entry-portrait" style="--tint: #94b2ff"
+                    ><span class="figure f4" aria-hidden="true"
+                      ><img alt="" src="site/cast-h.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Coda <kbd>5</kbd></h3>
+                    <b>Crescendo</b>
+                    <p>
+                      Keep firing. The fifth beat splits into a five-note fan that curls back toward a tracked foe.
+                    </p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-maple">
+                  <span class="entry-portrait" style="--tint: #ff9866"
+                    ><span class="figure f5" aria-hidden="true"
+                      ><img alt="" src="site/cast-h.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Maple <kbd>6</kbd></h3>
+                    <b>Leaf dance</b>
+                    <p>A pair of leaves weave past each other. Both can pass through a whole line of foes.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-nimbus">
+                  <span class="entry-portrait" style="--tint: #85e5ff"
+                    ><span class="figure f6" aria-hidden="true"
+                      ><img alt="" src="site/cast-h.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Nimbus <kbd>7</kbd></h3>
+                    <b>Thunder jump</b>
+                    <p>A double jump strikes a nearby target from above for three extra damage.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-dottie">
+                  <span class="entry-portrait" style="--tint: #afff56"
+                    ><span class="figure f7" aria-hidden="true"
+                      ><img alt="" src="site/cast-h.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Dottie <kbd>8</kbd></h3>
+                    <b>More cowbell</b>
+                    <p>
+                      Spinning cowbells hit for three damage each. Every hit adds four extra points to your Ring
+                      meter.
+                    </p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-nova">
+                  <span class="entry-portrait" style="--tint: #cf9bff"
+                    ><span class="figure f8" aria-hidden="true"
+                      ><img alt="" src="site/cast-i.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Nova <kbd>9</kbd></h3>
+                    <b>Gravity well</b>
+                    <p>A gravity well hangs where your shot hit. It swallows red orbs, charges Ring and collapses.</p>
+                  </div>
+                </div>
+                <div class="entry" id="belle-mira">
+                  <span class="entry-portrait" style="--tint: #ffaeff"
+                    ><span class="figure f9" aria-hidden="true"
+                      ><img alt="" src="site/cast-i.webp" loading="lazy" /></span
+                  ></span>
+                  <div>
+                    <h3>Mira <kbd>0</kbd></h3>
+                    <b>Mirror ball</b>
+                    <p>
+                      A mirror ball can bounce from one foe to two more. Aim for a group to get the most out of each
+                      shot.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="chapter" id="atlas">
+              <h2><span>07</span>Gold bell guide</h2>
+
+              <p>
+                Check <strong>Level Select</strong> for gaps in your collection. Open a stage below to see all three
+                spots in order. The percentages show roughly where to look on the progress bar. Tap a picture to see a
+                larger view.
+              </p>
+              <h3>Chime Valley</h3>
+              <details id="stage-1">
+                <summary><span>1-1</span> Morning Glory</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-1.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Morning Glory · Bell 1 near 4%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 4%</span></h4>
+                      <p>Follow the first notes. Jump at the end of the row and hold for height.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-2.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Morning Glory · Bell 2 near 58%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 58%</span></h4>
+                      <p>Ride the spring up to the long ledge. Use your air jump above it.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-3.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Morning Glory · Bell 3 near 84%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 84%</span></h4>
+                      <p>Leap from the sliding middle platform to the high shelf on the right.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-2">
+                <summary><span>1-2</span> Windmill Run</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-4.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Windmill Run · Bell 1 near 21%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 21%</span></h4>
+                      <p>Cross the moving bridge above the spikes. Check the far end of the last ledge.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-5.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Windmill Run · Bell 2 near 61%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 61%</span></h4>
+                      <p>Take the spring by the hanging chimes. Land on the long platform between them.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-6.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Windmill Run · Bell 3 near 87%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 87%</span></h4>
+                      <p>Float up the wind column and drift right to the lower of two ledges.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-3">
+                <summary><span>1-3</span> Alarm Above</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-7.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Alarm Above · Bell 1 near 5%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 5%</span></h4>
+                      <p>At the first pair of ledges, double jump directly above the hanging chime.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-8.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Alarm Above · Bell 2 near 36%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 36%</span></h4>
+                      <p>Keep right on the spring. Jump again above the long upper ledge.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-9.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Alarm Above · Bell 3 near 74%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 74%</span></h4>
+                      <p>Step up the orchard platforms past the chime. Aim for the highest shelf.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <h3>Moonlit Grove</h3>
+              <details id="stage-4">
+                <summary><span>2-1</span> Firefly Hollow</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-10.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Firefly Hollow · Bell 1 near 12%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 12%</span></h4>
+                      <p>Spring across the spikes to the second fading platform. Get off it quickly.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-11.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Firefly Hollow · Bell 2 near 55%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 55%</span></h4>
+                      <p>Ride the second lift to its peak and jump straight up.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-12.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Firefly Hollow · Bell 3 near 78%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 78%</span></h4>
+                      <p>Cross the spikes on fading steps. Jump from the middle one.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-5">
+                <summary><span>2-2</span> Vanishing Trail</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-13.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Vanishing Trail · Bell 1 near 11%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 11%</span></h4>
+                      <p>Climb past the bat swarm to the second ledge above the chime.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-14.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Vanishing Trail · Bell 2 near 47%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 47%</span></h4>
+                      <p>Between the falling stars, land on the high middle platform.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-15.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Vanishing Trail · Bell 3 near 86%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 86%</span></h4>
+                      <p>Take the spring by the spikes. Reach the second disappearing ledge.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-6">
+                <summary><span>2-3</span> Silk and Shadow</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-16.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Silk and Shadow · Bell 1 near 5%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 5%</span></h4>
+                      <p>Follow the three hanging chimes to the right. Climb to the second platform.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-17.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Silk and Shadow · Bell 2 near 46%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 46%</span></h4>
+                      <p>Clear the swarm by the chime. Rise to the long shelf above it.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-18.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Silk and Shadow · Bell 3 near 79%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 79%</span></h4>
+                      <p>Bounce across the wide spike bed to the fading ledge on the far side.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <h3>Brassworks</h3>
+              <details id="stage-7">
+                <summary><span>3-1</span> Copper Express</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-19.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Copper Express · Bell 1 near 11%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 11%</span></h4>
+                      <p>Slip between the fire jets. Double jump to the second high platform.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-20.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Copper Express · Bell 2 near 43%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 43%</span></h4>
+                      <p>Stay above the long spike bed. Ride the three sliding lifts to the last one.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-21.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Copper Express · Bell 3 near 74%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 74%</span></h4>
+                      <p>Catch the lift between two saws, then jump to the right ledge.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-8">
+                <summary><span>3-2</span> Overtime</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-22.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Overtime · Bell 1 near 17%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 17%</span></h4>
+                      <p>Climb the two fading steps between the saws. Jump again over the second.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-23.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Overtime · Bell 2 near 57%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 57%</span></h4>
+                      <p>Time the laser and ride the central lift above the spikes.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-24.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Overtime · Bell 3 near 81%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 81%</span></h4>
+                      <p>Stay on the high route. Leap to the third sliding lift above the spikes.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-9">
+                <summary><span>3-3</span> Furnace Beat</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-25.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Furnace Beat · Bell 1 near 14%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 14%</span></h4>
+                      <p>Jump from the first fading ledge, over the fire jet to the second.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-26.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Furnace Beat · Bell 2 near 56%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 56%</span></h4>
+                      <p>The laser runs up the middle. Catch the lift and jump at its peak.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-27.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Furnace Beat · Bell 3 near 80%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 80%</span></h4>
+                      <p>Find the moving steps over the spike bed. Stay high until the third.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <h3>Starfall Spire</h3>
+              <details id="stage-10">
+                <summary><span>4-1</span> Cloud Cathedral</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-28.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Cloud Cathedral · Bell 1 near 17%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 17%</span></h4>
+                      <p>Use the updraft. Dodge the falling stars and take the first high ledge.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-29.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Cloud Cathedral · Bell 2 near 54%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 54%</span></h4>
+                      <p>Cross the short middle lift and aim for the far end of the top shelf.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-30.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Cloud Cathedral · Bell 3 near 81%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 81%</span></h4>
+                      <p>Find the three chimes. Jump past the second one onto the high ledge.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-11">
+                <summary><span>4-2</span> The Last Ascent</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-31.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="The Last Ascent · Bell 1 near 15%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 15%</span></h4>
+                      <p>Ride the wind above the spikes to the narrow shelf under the falling stars.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-32.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="The Last Ascent · Bell 2 near 49%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 49%</span></h4>
+                      <p>Use the spring to reach the moving step. Jump to the rightmost fading ledge.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-33.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="The Last Ascent · Bell 3 near 87%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 87%</span></h4>
+                      <p>Wait for the laser to pass. Rise with the middle lift above the spikes.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details id="stage-12">
+                <summary><span>4-3</span> Midnight Toll</summary>
+                <div class="locations">
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-34.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Midnight Toll · Bell 1 near 11%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 1 <span>Near 11%</span></h4>
+                      <p>Take the updraft at the star shower. Land on the high ledge above the spikes.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-35.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Midnight Toll · Bell 2 near 37%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 2 <span>Near 37%</span></h4>
+                      <p>Watch for the red warning lines. Climb to the middle of three platforms.</p>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                      <img
+                        src="site/stills/gold-36.webp"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        alt="Midnight Toll · Bell 3 near 81%"
+                      /><span
+                        ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                      ></span>
+                    </button>
+                    <div>
+                      <h4>Bell 3 <span>Near 81%</span></h4>
+                      <p>Ride the lift between two fading steps, then jump above the laser.</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </section>
+            <section class="chapter" id="guardians">
+              <h2><span>08</span>Guardians</h2>
+
+              <p>
+                The guardian raises a shield at half health. Touch every marked bell in the arena to break the shield
+                and clear the shots. Each bell refreshes your dash and air jump. These bells are separate from the 36
+                in the campaign.
+              </p>
+              <div class="guardian" id="boss-1">
+                <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                  <img
+                    src="site/stills/boss-1.webp"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    alt="Baron Tick in Chime Valley"
+                  /><span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+                <div>
+                  <h3>Baron Tick</h3>
+                  <p>
+                    The clock spits twelve cogs. The four on the main axes travel faster, so aim for a diagonal gap.
+                    When he lines up a charge, wait for him to commit before jumping.
+                  </p>
+                  <p>
+                    <strong>Shield break.</strong> Touch the single low bell on the far side. His next attack is a
+                    rush.
+                  </p>
+                </div>
+              </div>
+              <div class="guardian" id="boss-2">
+                <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                  <img
+                    src="site/stills/boss-2.webp"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    alt="Madame Luna in Moonlit Grove"
+                  /><span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+                <div>
+                  <h3>Madame Luna</h3>
+                  <p>
+                    Her petals curl in opposite directions. Step between the arcs and watch the vertical lines that
+                    mark falling stars.
+                  </p>
+                  <p>
+                    <strong>Shield break.</strong> Tag the high bell on your side first. Use the refreshed dash to
+                    reach the low one across the room.
+                  </p>
+                </div>
+              </div>
+              <div class="guardian" id="boss-3">
+                <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                  <img
+                    src="site/stills/boss-3.webp"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    alt="Major Brass in Brassworks"
+                  /><span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+                <div>
+                  <h3>Major Brass</h3>
+                  <p>
+                    He targets where you stand as he rises. Move clear, then jump as he hits the floor to dodge the
+                    rolling cogs. His second set travels higher.
+                  </p>
+                  <p>
+                    <strong>Shield break.</strong> Both bells hang high. Use the air jump the first bell gives you to
+                    cross to the other.
+                  </p>
+                </div>
+              </div>
+              <div class="guardian" id="boss-4">
+                <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                  <img
+                    src="site/stills/boss-4.webp"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    alt="The Hush King in Starfall Spire"
+                  /><span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+                <div>
+                  <h3>The Hush King</h3>
+                  <p>
+                    Find the opening in his wall of notes before it starts moving. The gap rises in the second half of
+                    the fight. Keep your second jump for the correction.
+                  </p>
+                  <p>
+                    <strong>Shield break.</strong> Hit the low middle bell between the two high ones. Each bell
+                    restores your dash.
+                  </p>
+                </div>
+              </div>
+              <aside class="callout" id="rush">
+                <h3>Boss Rush</h3>
+                <p>
+                  Finish Midnight Toll to unlock Boss Rush on the title screen. You start with a full Ring meter. Beat
+                  all four guardians on one life bar. Up to two hearts return between rounds.
+                </p>
+              </aside>
+            </section>
+            <section class="chapter" id="records">
+              <h2><span>09</span>Races &amp; ranks</h2>
+
+              <h3 id="races">Race the rivals</h3>
+              <p>
+                Choose <strong>Races</strong> on the title screen. The other Belle follows a recorded run. Check the
+                time gap at each checkpoint. Gold bells boost your speed. The clock keeps ticking through a fall or a
+                trip back to a checkpoint.
+              </p>
+              <button class="spread" type="button" data-photo aria-label="Enlarge image">
+                <img
+                  src="site/stills/race-1.webp"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  alt="The race against Zest on Citrus Coast."
+                /><span
+                  ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                ></span>
+              </button>
+              <table class="times">
+                <thead>
+                  <tr>
+                    <th scope="col">Course</th>
+                    <th scope="col">Rival</th>
+                    <th scope="col">Time to beat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr id="race-1">
+                    <th scope="row">Citrus Coast</th>
+                    <td>Zest</td>
+                    <td>00:21.96</td>
+                  </tr>
+                  <tr id="race-2">
+                    <th scope="row">Neon Narrows</th>
+                    <td>Riff</td>
+                    <td>00:23.03</td>
+                  </tr>
+                  <tr id="race-3">
+                    <th scope="row">Boiler Bend</th>
+                    <td>Ember</td>
+                    <td>00:22.00</td>
+                  </tr>
+                  <tr id="race-4">
+                    <th scope="row">Aurora Pass</th>
+                    <td>Pearl</td>
+                    <td>00:25.43</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p>
+                Beat the rival’s time to earn a star. The clock displays hundredths of a second, but the game compares
+                the finer times it records. An exact tie goes to the rival.
+              </p>
+              <h3>Campaign ranks</h3>
+              <p>
+                Earn the highest rank you qualify for on a single run. Each stage keeps your best rank, fastest time
+                and top score separately.
+              </p>
+              <dl class="grades">
+                <div>
+                  <dt>S</dt>
+                  <dd>All three bells without losing a heart.</dd>
+                </div>
+                <div>
+                  <dt>A</dt>
+                  <dd>All three bells, or two without running out of hearts.</dd>
+                </div>
+                <div>
+                  <dt>B</dt>
+                  <dd>At least one bell, or a finish without running out of hearts.</dd>
+                </div>
+                <div>
+                  <dt>C</dt>
+                  <dd>Finish after a respawn without collecting a bell.</dd>
+                </div>
+              </dl>
+              <p>
+                Defeat enemies within 2.4 seconds of each other to build a multiplier up to five. At the finish, each
+                bell adds 1,500 points. A hitless run earns another 2,500 and speed adds up to 10,000.
+              </p>
+            </section>
+            <section class="chapter" id="help">
+              <h2><span>10</span>Help &amp; downloads</h2>
+
+              <h3>Can I check a stage without leaving my run?</h3>
+              <p>
+                When you play on the website, pause and choose <strong>Stage guide</strong>. The relevant bell
+                locations, guardian or race record will open in a new tab. Return to the game tab and resume.
+                <strong>Back to site</strong> leaves the current attempt.
+              </p>
+              <h3>Where did my progress go?</h3>
+              <p>
+                Use the same browser profile and the same file or web address. Choose <strong>Continue</strong> to
+                start the next unlocked stage or <strong>Level Select</strong> to revisit a stage. Checkpoints last
+                for the current attempt. Your stage results, race records, character choice, unlocks, controls and
+                sound options save in this browser.
+              </p>
+              <p>
+                Private tabs, blocked storage, deleting site data or moving a local file can leave you with a fresh
+                save. The downloadable game and this site may have separate saves.
+              </p>
+              <h3>How do I play offline?</h3>
+              <p>
+                Download the <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether.html" download>single HTML game</a> and open it in your
+                browser. If you have the <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Complete.zip" download>Complete Edition</a>,
+                unzip it first. All game art, music and sounds are inside the HTML file.
+              </p>
+              <h3>Why is the game quiet?</h3>
+              <p>
+                Press a key or tap the game to start sound. Check <kbd>M</kbd> for mute. In
+                <strong>Settings</strong> or <strong>Jukebox</strong>, use left and right to adjust music and effects
+                separately. The <a href="index.html#soundtrack">album player</a> on the site has its own mute, volume
+                and loop controls.
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Soundtrack.zip" download>Download the album</a> for all 19 tracks and
+                the Bell Kit with 56 individual WAV samples.
+              </p>
+              <h3 id="print">Print your own copy</h3>
+              <p>
+                Choose actual size or 100% scale. The
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Manual.pdf">reading copy</a> displays one page at a time. Use the
+                folded version below to make a booklet that fits inside a DVD case.
+              </p>
+              <aside class="callout">
+                <strong>Printing on US Letter?</strong>
+                <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-US-Letter.zip" download>Get the five Letter projects (122 MB)</a>.
+                The case insert prints on two single-sided sheets joined at the spine. The individual PDFs below are
+                for A4 paper.
+              </aside>
+              <div class="print-projects">
+                <div>
+                  <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Booklet.pdf" download
+                    ><img src="site/print/Booklet.jpg" alt="" loading="lazy" width="940" height="665" />
+                    <h4>
+                      Fold the manual<svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                    </h4>
+                    <span>PDF · 57.4 MB</span></a
+                  >
+                  <p>
+                    Print fourteen A4 sheets double-sided, flipping on the short edge. Trim and stack them in the
+                    order shown. Fold through the center.
+                  </p>
+                </div>
+                <div>
+                  <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Case.pdf" download
+                    ><img src="site/print/Case.jpg" alt="" loading="lazy" width="940" height="665" />
+                    <h4>
+                      Wrap a DVD case<svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                    </h4>
+                    <span>PDF · 5.3 MB</span></a
+                  >
+                  <p>
+                    Print on A4 landscape. Trim to the outer marks and fold on the two spine marks. The insert fits a
+                    14 mm spine.
+                  </p>
+                </div>
+                <div>
+                  <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Mini-Box.pdf" download
+                    ><img src="site/print/Mini-Box.jpg" alt="" loading="lazy" width="940" height="665" />
+                    <h4>
+                      Build the mini box<svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                    </h4>
+                    <span>PDF · 5.2 MB</span></a
+                  >
+                  <p>
+                    Use one A4 sheet of light card. Cut around the outline, crease the tabs and glue the seam. The box
+                    is 13.3 cm tall.
+                  </p>
+                </div>
+                <div>
+                  <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Stickers.pdf" download
+                    ><img
+                      src="site/print/Stickers.jpg"
+                      alt="Ten Starfall Spire stickers from sheet seven"
+                      loading="lazy"
+                      width="665"
+                      height="940"
+                    />
+                    <h4>
+                      Cut out the choir<svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
+                    </h4>
+                    <span>PDF · 32.1 MB</span></a
+                  >
+                  <p>
+                    Print nine sheets on A4 sticker paper and cut out 92 stickers. The four friends are on sheets 2
+                    and 3. Sheets 4–7 have ten instruments per world. Sheets 8 and 9 hold four switches and twelve
+                    keys.
+                  </p>
+                </div>
+              </div>
+              <aside class="callout print-chart">
+                <button class="spread" type="button" data-photo aria-label="Preview the cast chart">
+                  <img
+                    src="site/print/Duets.jpg"
+                    width="665"
+                    height="940"
+                    alt="The trio chart with all 30 Belles and their keys."
+                    loading="lazy"
+                  />
+                  <span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+                <div>
+                  <h3>Cast &amp; bell chart</h3>
+                  <p>
+                    Print double-sided in portrait and flip on the long edge. Keep the keys for all 30 Belles on the
+                    front and all 56 instruments on the back.
+                  </p>
+                  <p><a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Duets.pdf" download>Download the chart (22.2 MB)</a></p>
+                </div>
+                <button class="spread" type="button" data-photo aria-label="Preview the bell chart">
+                  <img
+                    src="site/print/Bell-Chart.jpg"
+                    width="665"
+                    height="940"
+                    alt="The back of the chart shows all 56 instruments."
+                    loading="lazy"
+                  />
+                  <span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-zoom" /></svg
+                  ></span>
+                </button>
+              </aside>
+              <p>
+                Want the <a href="extras/Belle-Bellwether-Front.png" download>front cover</a> by itself? Download the
+                original PNG or get the <a href="https://github.com/steph4n-gh/belle-bellwether/releases/download/v1.0.0/Belle-Bellwether-Art.zip" download>art pack</a> with phone and
+                desktop wallpapers.
+              </p>
+            </section>
+          </article>
+        </div>
+      </div>
+      <section class="finale">
+        <h2>Ready to ring?</h2>
+        <div class="end-actions">
+          <a class="arc-btn" href="index.html#play"
+            ><svg class="icon" aria-hidden="true"><use href="#i-game" /></svg>Play now</a
+          ><a class="arc-btn dark" href="index.html#downloads"
+            ><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>Downloads</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="foot-content wrap">
+        <a class="brand" href="index.html#top"
+          ><img src="assets/belle.webp" width="44" height="44" alt="" /><span><b>Belle</b> Bellwether</span></a
+        >
+        <div class="foot-links">
+          <a href="index.html#play">Play now</a><a href="manual.html">Manual</a><a href="manual.html#help">Help</a
+          ><a href="index.html#downloads">Downloads</a>
+        </div>
+        <a class="go-up" href="#top"
+          ><svg class="icon up" aria-hidden="true"><use href="#i-back" /></svg> Back to top</a
+        >
+      </div>
+      <div class="byline wrap">
+        <span>Created by <a href="https://x.com/steph4n">@steph4n</a> · <a href="https://github.com/steph4n-gh">steph4n-gh</a> on GitHub</span>
+        <span><a href="https://github.com/steph4n-gh/belle-bellwether">Get the source</a> · <a href="https://github.com/steph4n-gh/belle-bellwether/blob/main/CREDITS.md">Credits &amp; licenses</a></span>
+      </div>
+    </footer>
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <div class="dialog-bar">
+        <h2 id="viewer-title"></h2>
+        <button type="button" class="close" aria-label="Close">
+          <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <div class="screen"></div>
+    </dialog>
+    <script src="bells.js"></script>
+    <script src="site/site.js"></script>
+  </body>
+</html>
